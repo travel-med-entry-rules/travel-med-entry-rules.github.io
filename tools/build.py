@@ -7,18 +7,18 @@ CSS=f"""*{{box-sizing:border-box}}body{{margin:0;font-family:-apple-system,'Appl
 main{{max-width:640px;margin:0 auto;padding:20px 16px 40px}}header{{border-bottom:3px solid {ph['color']};padding-bottom:10px;margin-bottom:16px}}
 h1{{font-size:22px;margin:4px 0}}h2{{font-size:15px;margin:22px 0 8px;color:{ph['color']}}}.card{{background:#fff;border-radius:10px;padding:14px 16px;box-shadow:0 1px 3px #0001}}
 .badge{{display:inline-block;color:#fff;border-radius:99px;padding:2px 10px;font-size:12px}}ul{{margin:0;padding-left:18px}}li{{margin:4px 0}}
-a{{color:#0a7d46;word-break:break-all}}.todo{{color:#c0392b}}.small{{font-size:12px;color:#666}}.tag{{display:inline-block;font-size:11px;border-radius:4px;padding:0 5px;margin-right:4px;border:1px solid}}.t-원문{{color:#0a7d46}}.t-국문,.t-국문추가{{color:#1f5fa8}}.t-확인필요{{color:#c0392b}}footer{{margin-top:24px;font-size:12px;color:#666}}"""
+a{{color:#0a7d46;word-break:break-all}}.todo{{color:#c0392b}}.small{{font-size:12px;color:#666}}.src{{font-size:12px;color:#888}}.chk{{color:#c0392b}}footer{{margin-top:24px;font-size:12px;color:#666}}"""
 def link(u,t): return f'<a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a>' if u else f'<span class="todo">{e(t)} (링크 미입력)</span>'
 def page(c):
     s,col=ST[c['status']]
     ko=''.join(f"<li>{link(x['url'],x['label'])}</li>" for x in c['sources'] if x.get('kind')=='ko')
     lo=''.join(f"<li>{link(x['url'],x['label'])}</li>" for x in c['sources'] if x.get('kind')!='ko')
     d=e(c['verified_on']) if c['verified_on'] else '<span class="todo">미입력</span>'
-    summ=''.join(f'<li><span class="tag t-{x["tag"].replace(" ","")}">{e(x["tag"])}</span>{e(x["text"])}</li>' for x in c['summary'])
+    summ=''.join(f'<li{" class=chk" if x["check"] else ""}>{"확인 필요: " if x["check"] else ""}{e(x["text"])} <span class="src">— {e(x["source"])}</span></li>' for x in c['summary'])
     kit=''.join(f'<li>{e(r)}</li>' for r in c['kit'])
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(c['name'])} 의약품 반입 안내 · {e(ph['name'])}</title><style>{CSS}</style></head><body><main>
 <header><div class="small">{e(ph['name'])} · 해외여행 상비약 키트</div><h1>{e(c['name'])} 의약품 반입 안내</h1><span class="badge" style="background:{col}">{s}</span> <span class="small">정리 기준일: {d}</span></header>
-<h2>핵심 내용 <span class="small">({d} 기준 정리)</span></h2><div class="card"><ul>{summ}</ul><div class="small" style="margin-top:8px">원문: 현지 정부 자료 번역·요약 / 국문: 외교부·재외공관 공지 / 국문 추가: 원문에 없고 국문 공지에만 있는 내용 / 확인 필요: 자료 간 차이·한계</div></div>
+<h2>핵심 내용 <span class="small">({d} 기준 정리)</span></h2><div class="card"><ul>{summ}</ul></div>
 <h2>약국 키트 구성</h2><div class="card"><ul>{kit}</ul></div>
 <h2>국문 안내 (외교부·재외공관)</h2><div class="card"><ul>{ko}</ul></div>
 <h2>현지 공식 원문</h2><div class="card"><ul>{lo}</ul></div>
