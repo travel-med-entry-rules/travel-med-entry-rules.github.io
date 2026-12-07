@@ -53,6 +53,16 @@
    ],
    "sources": [
     {
+     "kind": "ko",
+     "label": "주싱가포르 대한민국 대사관 홈페이지 (공지사항)",
+     "url": "https://www.mofa.go.kr/sg-ko/index.do"
+    },
+    {
+     "kind": "ko",
+     "label": "외교부 해외안전여행",
+     "url": "https://www.0404.go.kr"
+    },
+    {
      "kind": "local",
      "label": "싱가포르 보건과학청(HSA) – Travelling with medications",
      "url": "https://www.hsa.gov.sg/travelling-with-medication-and-medical-devices/personal-medications/"
@@ -102,6 +112,16 @@
     "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
    ],
    "sources": [
+    {
+     "kind": "ko",
+     "label": "주태국 대한민국 대사관 홈페이지 (공지사항)",
+     "url": "https://www.mofa.go.kr/th-ko/index.do"
+    },
+    {
+     "kind": "ko",
+     "label": "외교부 해외안전여행",
+     "url": "https://www.0404.go.kr"
+    },
     {
      "kind": "local",
      "label": "태국 식품의약품청(Thai FDA) – Bringing of health products",
@@ -158,6 +178,16 @@
    ],
    "sources": [
     {
+     "kind": "ko",
+     "label": "주베트남 대한민국 대사관 홈페이지 (공지사항)",
+     "url": "https://www.mofa.go.kr/vn-ko/index.do"
+    },
+    {
+     "kind": "ko",
+     "label": "외교부 해외안전여행",
+     "url": "https://www.0404.go.kr"
+    },
+    {
      "kind": "local",
      "label": "주호주 베트남대사관 – Bringing medication into Viet Nam (베트남 관세청 정보)",
      "url": "https://vietnamembassy.org.au/en-us/vietnam-visa/ArtMID/648/ArticleID/690"
@@ -176,6 +206,16 @@
     "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
    ],
    "sources": [
+    {
+     "kind": "ko",
+     "label": "주필리핀 대한민국 대사관 홈페이지 (공지사항)",
+     "url": "https://www.mofa.go.kr/ph-ko/index.do"
+    },
+    {
+     "kind": "ko",
+     "label": "외교부 해외안전여행",
+     "url": "https://www.0404.go.kr"
+    },
     {
      "kind": "local",
      "label": "필리핀 외교부(주영국 대사관) – Bringing Drugs / Medicine into the Philippines",
@@ -200,6 +240,16 @@
     "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
    ],
    "sources": [
+    {
+     "kind": "ko",
+     "label": "주인도네시아 대한민국 대사관 홈페이지 (공지사항)",
+     "url": "https://www.mofa.go.kr/id-ko/index.do"
+    },
+    {
+     "kind": "ko",
+     "label": "외교부 해외안전여행",
+     "url": "https://www.0404.go.kr"
+    },
     {
      "kind": "local",
      "label": "인도네시아 BPOM 규정 2023년 제28호(PDF, 인도네시아어)",
@@ -275,6 +325,16 @@
     "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
    ],
    "sources": [
+    {
+     "kind": "ko",
+     "label": "주호주 대한민국 대사관 홈페이지 (공지사항)",
+     "url": "https://www.mofa.go.kr/au-ko/index.do"
+    },
+    {
+     "kind": "ko",
+     "label": "외교부 해외안전여행",
+     "url": "https://www.0404.go.kr"
+    },
     {
      "kind": "local",
      "label": "호주 치료용품청(TGA) – Entering Australia",

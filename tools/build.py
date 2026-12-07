@@ -11,7 +11,7 @@ a{{color:#0a7d46;word-break:break-all}}.todo{{color:#c0392b}}.small{{font-size:1
 def link(u,t): return f'<a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a>' if u else f'<span class="todo">{e(t)} (링크 미입력)</span>'
 def page(c):
     s,col=ST[c['status']]
-    ko=''.join(f"<li>{link(x['url'],x['label'])}</li>" for x in c['sources'] if x.get('kind')=='ko') or '<li class="small">해당 국가 공관의 의약품 반입 공지를 찾지 못했습니다. 외교부 해외안전여행(0404.go.kr)의 국가별 정보를 확인하세요.</li>'
+    ko=''.join(f"<li>{link(x['url'],x['label'])}</li>" for x in c['sources'] if x.get('kind')=='ko')
     lo=''.join(f"<li>{link(x['url'],x['label'])}</li>" for x in c['sources'] if x.get('kind')!='ko')
     cp=link(c['copy_url'],'최신 공지 사본(PDF/캡처)')
     d=e(c['verified_on']) if c['verified_on'] else '<span class="todo">미입력</span>'
