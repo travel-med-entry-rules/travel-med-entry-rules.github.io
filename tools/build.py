@@ -16,12 +16,12 @@ def page(c):
     d=e(c['verified_on']) if c['verified_on'] else '<span class="todo">미입력</span>'
     summ=''.join(f'<li{" class=chk" if x["check"] else ""}>{"확인 필요: " if x["check"] else ""}{e(x["text"])} <span class="src">— {e(x["source"])}</span></li>' for x in c['summary'])
     ing=''.join(f'<li{" class=chk" if x["check"] else ""}><b>{e(x["name"])}</b>: {"확인 필요: " if x["check"] else ""}{e(x["rule"])} <span class="src">— {e(x["source"])}</span></li>' for x in c['ingredients'])
-    kit=''.join(f'<li>{e(r)}</li>' for r in c['kit'])
+    note=''.join(f'<li>{e(r)}</li>' for r in c['kit'] if '뎅기' in r)
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(c['name'])} 의약품 반입 안내 · {e(ph['name'])}</title><style>{CSS}</style></head><body><main>
-<header><div class="small">{e(ph['name'])} · 해외여행 상비약 키트</div><h1>{e(c['name'])} 의약품 반입 안내</h1><span class="badge" style="background:{col}">{s}</span> <span class="small">정리 기준일: {d}</span></header>
+<header><div class="small">{e(ph['name'])} · 여행 상비약 세트</div><h1>{e(c['name'])} 의약품 반입 안내</h1><span class="badge" style="background:{col}">{s}</span> <span class="small">정리 기준일: {d}</span></header>
 <h2>핵심 내용 <span class="small">({d} 기준 정리)</span></h2><div class="card"><ul>{summ}</ul></div>
 <h2>상비약 주요 성분 기준 <span class="small">(슈도에페드린·코데인·덱스트로메토르판)</span></h2><div class="card"><ul>{ing}</ul></div>
-<h2>약국 키트 구성</h2><div class="card"><ul>{kit}</ul></div>
+{('<h2>여행 중 참고</h2><div class="card"><ul>'+note+'</ul></div>') if note else ''}
 <h2>국문 안내 (외교부·재외공관)</h2><div class="card"><ul>{ko}</ul></div>
 <h2>현지 공식 원문</h2><div class="card"><ul>{lo}</ul></div>
 <h2>문의</h2><div class="card"><a href="https://www.0404.go.kr" target="_blank" rel="noopener">외교부 해외안전여행 0404.go.kr</a> · 영사콜센터 ☎ +82-2-3210-0404<br>{e(ph['name'])} ☎ {e(ph['phone'])}</div>
