@@ -29,6 +29,16 @@
     },
     {
      "kind": "local",
+     "label": "후생노동성 마약단속부 – 의약품인 각성제 원료 휴대 수출입 안내(PDF)",
+     "url": "https://www.ncd.mhlw.go.jp/dl_data/keitai/guide_srm_jp20241212.pdf"
+    },
+    {
+     "kind": "local",
+     "label": "도쿄도 – 각성제 원료 목록(농도 규제 포함, PDF)",
+     "url": "https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/r6-8_kakugenichiran"
+    },
+    {
+     "kind": "local",
      "label": "후생노동성 마약단속부 – 마약·각성제 원료 휴대 입국 절차",
      "url": "https://www.ncd.mhlw.go.jp/shinsei6.html"
     }
@@ -53,6 +63,11 @@
     {
      "text": "각성제·대마는 반입 금지입니다. 의료용 마약·각성제 원료는 본인 처방과 사전 허가가 있어야 하며, 우편이나 대리 운반은 안 됩니다.",
      "source": "일본 후생노동성",
+     "check": false
+    },
+    {
+     "text": "에페드린·슈도에페드린·메틸에페드린은 각성제 원료로 지정돼 있으며, 제제 중 함량이 10% 이하이면 각성제 원료에서 제외됩니다. 10%를 넘는 제제는 지방후생국 사전 허가 없이 휴대 반입할 수 없습니다.",
+     "source": "일본 후생노동성 마약단속부·도쿄도 각성제 원료 목록",
      "check": false
     },
     {
