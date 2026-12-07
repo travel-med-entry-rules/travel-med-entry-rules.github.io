@@ -31,4 +31,15 @@ for c in cfg['countries']:
     open(os.path.join(out,'country',c['slug']+'.html'),'w',encoding='utf-8').write(page(c))
 rows=''.join(f"<li><a href='country/{c['slug']}.html'>{e(c['name'])}</a> <span class='small'>{ST[c['status']][0]}</span></li>" for c in cfg['countries'])
 open(os.path.join(out,'index.html'),'w',encoding='utf-8').write(f"<!doctype html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>{e(ph['name'])} 국가별 반입 안내</title><style>{CSS}</style></head><body><main><header><h1>{e(ph['name'])} 국가별 의약품 반입 안내</h1></header><div class='card' style='margin-bottom:14px'><b>이용 안내</b><ul><li>이 페이지는 각 나라의 공식 안내를 약국에서 정리해 <b>보관해 둔 자료</b>입니다.</li><li>규정은 바뀔 수 있으니, 출국 전에 나라별 페이지의 <b>공식 홈페이지 링크</b>에서 최신 내용을 확인하세요.</li><li>나라별로 <b>국문 안내(외교부·공관)</b>와 <b>현지 원문</b> 링크를 여러 개 달아 두었습니다. 한 곳이 열리지 않으면 다른 링크를 이용하세요.</li></ul></div><div class='card'><ul>{rows}</ul></div><footer>{e(cfg['common_disclaimer'])}</footer></main></body></html>")
-print(len(cfg['countries']),'pages')
+# QR별 세트 페이지: /<slug>/ — 해당 세트 나라만 보임
+byslug={c['slug']:c for c in cfg['countries']}
+for st in cfg.get('sets',[]):
+    d=os.path.join(out,st['slug']); os.makedirs(d,exist_ok=True)
+    cs=[byslug[x] for x in st['countries']]
+    if len(cs)==1:
+        h=page(cs[0]).replace('href="country/','href="../country/')
+    else:
+        r=''.join(f"<li><a href='../country/{c['slug']}.html'>{e(c['name'])}</a> <span class='small'>{ST[c['status']][0]}</span></li>" for c in cs)
+        h=f"<!doctype html><html lang='ko'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>{e(st['name'])} 반입 안내 · {e(ph['name'])}</title><style>{CSS}</style></head><body><main><header><div class='small'>{e(ph['name'])} · {e(st['name'])}</div><h1>나라별 의약품 반입 안내</h1></header><div class='card' style='margin-bottom:14px'><ul><li>여행하실 나라를 눌러 주세요.</li><li>규정은 바뀔 수 있으니, 출국 전에 나라별 페이지의 <b>공식 홈페이지 링크</b>에서 최신 내용을 확인하세요.</li></ul></div><div class='card'><ul>{r}</ul></div><footer>{e(cfg['common_disclaimer'])}</footer></main></body></html>"
+    open(os.path.join(d,'index.html'),'w',encoding='utf-8').write(h)
+print(len(cfg['countries']),'pages',len(cfg.get('sets',[])),'sets')

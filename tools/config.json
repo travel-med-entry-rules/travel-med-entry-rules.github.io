@@ -875,5 +875,42 @@
         }
       ]
     }
+  ],
+  "sets": [
+    {
+      "slug": "sea",
+      "name": "동남아 여행 상비약 세트",
+      "countries": [
+        "singapore",
+        "thailand",
+        "malaysia",
+        "vietnam",
+        "philippines",
+        "indonesia"
+      ]
+    },
+    {
+      "slug": "japan",
+      "name": "일본 여행 상비약 세트",
+      "countries": [
+        "japan"
+      ]
+    },
+    {
+      "slug": "china",
+      "name": "중국 여행 상비약 세트",
+      "countries": [
+        "china"
+      ]
+    },
+    {
+      "slug": "west",
+      "name": "미주·유럽·호주 여행 상비약 세트",
+      "countries": [
+        "usa",
+        "uk-europe",
+        "australia"
+      ]
+    }
   ]
 }
