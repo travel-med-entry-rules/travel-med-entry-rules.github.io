@@ -11,14 +11,16 @@ a{{color:#0a7d46;word-break:break-all}}.todo{{color:#c0392b}}.small{{font-size:1
 def link(u,t): return f'<a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a>' if u else f'<span class="todo">{e(t)} (링크 미입력)</span>'
 def page(c):
     s,col=ST[c['status']]
-    src=''.join(f"<li>{link(x['url'],x['label'])}</li>" for x in c['sources'])
+    ko=''.join(f"<li>{link(x['url'],x['label'])}</li>" for x in c['sources'] if x.get('kind')=='ko') or '<li class="small">해당 국가 공관의 의약품 반입 공지를 찾지 못했습니다. 외교부 해외안전여행(0404.go.kr)의 국가별 정보를 확인하세요.</li>'
+    lo=''.join(f"<li>{link(x['url'],x['label'])}</li>" for x in c['sources'] if x.get('kind')!='ko')
     cp=link(c['copy_url'],'최신 공지 사본(PDF/캡처)')
     d=e(c['verified_on']) if c['verified_on'] else '<span class="todo">미입력</span>'
     rules=''.join(f'<li>{e(r)}</li>' for r in c['rules'])
     return f"""<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(c['name'])} 의약품 반입 안내 · {e(ph['name'])}</title><style>{CSS}</style></head><body><main>
 <header><div class="small">{e(ph['name'])} · 해외여행 상비약 키트</div><h1>{e(c['name'])} 의약품 반입 안내</h1><span class="badge" style="background:{col}">{s}</span> <span class="small">확인 기준일: {d}</span></header>
 <h2>규정 요약</h2><div class="card"><ul>{rules}</ul></div>
-<h2>공식 출처 (원문)</h2><div class="card"><ul>{src}</ul></div>
+<h2>국문 안내 (외교부·재외공관)</h2><div class="card"><ul>{ko}</ul></div>
+<h2>현지 공식 원문</h2><div class="card"><ul>{lo}</ul></div>
 <h2>공식 홈페이지가 열리지 않을 때</h2><div class="card"><ul><li>{cp}</li></ul><div class="small">약국에서 받아 둔 최신 공지 사본입니다. 접속이 되면 공식 홈페이지 내용을 우선하세요.</div></div>
 <h2>문의</h2><div class="card">{e(ph['name'])} ☎ {e(ph['phone'])}<br><a href="https://www.0404.go.kr" target="_blank" rel="noopener">외교부 해외안전여행 0404.go.kr</a></div>
 <footer>{e(cfg['common_disclaimer'])}</footer></main></body></html>"""

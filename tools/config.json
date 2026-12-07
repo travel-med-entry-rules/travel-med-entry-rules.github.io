@@ -1,50 +1,293 @@
 {
- "pharmacy": {"name": "아현올리브약국", "phone": "02-6373-9284", "color": "#0CAB60"},
+ "pharmacy": {
+  "name": "아현올리브약국",
+  "phone": "02-6373-9284",
+  "color": "#0CAB60"
+ },
  "common_disclaimer": "본 안내는 약국이 공개된 공식 자료를 기준일 시점에 확인해 정리한 참고 정보이며, 통관·입국 심사 결과를 보장하지 않습니다. 출국 전 외교부 해외안전여행(0404.go.kr)과 목적지 정부 공식 사이트에서 최신 내용을 다시 확인하세요. 처방약·마약류·향정신성의약품은 이 키트에 포함되지 않습니다.",
  "countries": [
-  {"slug":"japan","name":"일본","status":"official","group":"일본·싱가포르형(엄격)",
-   "rules":["일반의약품(OTC)은 2개월분 이내, 외용약은 품목당 24개 이내가 기준입니다.","각성제 원료 성분(에페드린·슈도에페드린 계열 등)과 코데인 함유 제품은 키트에서 제외했습니다.","원래 포장 그대로 소지하세요(소분·재포장 금지)."],
-   "sources":[{"label":"일본 후생노동성(MHLW) 의약품 개인 휴대 반입 안내","url":""}],
-   "copy_url":"","verified_on":""},
-  {"slug":"singapore","name":"싱가포르","status":"official","group":"일본·싱가포르형(엄격)",
-   "rules":["니코틴 껌 등 니코틴 함유 제품과 껌류는 반입 제한 대상이라 키트에서 제외했습니다.","각성제 원료·코데인 함유 제품은 키트에서 제외했습니다.","원래 포장 그대로, 여행 기간 내 개인 사용량만 소지하세요."],
-   "sources":[{"label":"싱가포르 보건과학청(HSA) 여행자 의약품 안내","url":""}],
-   "copy_url":"","verified_on":""},
-  {"slug":"china","name":"중국","status":"secondary","group":"중국",
-   "rules":["외교부 공지 기준으로 정리했으며, 중국 측 OTC 수량 기준은 아직 직접 확인하지 못했습니다.","각성제 원료·코데인·에페드라 함유 제품은 키트에서 제외했습니다.","원래 포장 그대로, 개인 사용량 이내로 소지하세요."],
-   "sources":[{"label":"외교부 중국 의약품 반입 관련 공지","url":""}],
-   "copy_url":"","verified_on":""},
-  {"slug":"thailand","name":"태국","status":"official","group":"동남아",
-   "rules":["개인 사용 의약품은 30일분 이내가 기준입니다.","원래 포장 그대로 소지하세요.","에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."],
-   "sources":[{"label":"태국 식품의약품청(Thai FDA) 안내","url":""}],
-   "copy_url":"","verified_on":""},
-  {"slug":"malaysia","name":"말레이시아","status":"official","group":"동남아",
-   "rules":["개인 사용 의약품은 1개월분 이내가 기준입니다(주말레이시아 한국대사관 안내 기준).","원래 포장 그대로 소지하세요.","에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."],
-   "sources":[{"label":"주말레이시아 대한민국대사관 공지","url":""}],
-   "copy_url":"","verified_on":""},
-  {"slug":"vietnam","name":"베트남","status":"official","group":"동남아",
-   "rules":["비규제 의약품은 소매가 합계 200달러 이내 기준이 안내돼 있으나, 여행자 휴대품에 그대로 적용되는지는 불명확합니다.","원래 포장 그대로, 소량 개인용으로 소지하세요.","에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."],
-   "sources":[{"label":"주베트남 대한민국대사관 공지","url":""}],
-   "copy_url":"","verified_on":""},
-  {"slug":"philippines","name":"필리핀","status":"unverified","group":"동남아",
-   "rules":["수량 기준표는 공식 자료에서 확인하지 못했습니다. 개인 사용 소량, 원래 포장 원칙으로 구성했습니다.","에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."],
-   "sources":[{"label":"필리핀 식품의약청(FDA Philippines)","url":""}],
-   "copy_url":"","verified_on":""},
-  {"slug":"indonesia","name":"인도네시아","status":"unverified","group":"동남아",
-   "rules":["공식 규정을 직접 확인하지 못했습니다. 키트 구매 전 약사와 상담이 필요합니다.","에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."],
-   "sources":[{"label":"인도네시아 식품의약품청(BPOM)","url":""}],
-   "copy_url":"","verified_on":""},
-  {"slug":"usa","name":"미국","status":"official","group":"미국·유럽·호주",
-   "rules":["개인 사용 소량을 원래 포장 그대로 소지하세요.","보안 검색에서 의학적으로 필요한 액상 약은 100ml를 넘어도 반입할 수 있으나, 검색 시 별도 신고가 필요합니다.","에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."],
-   "sources":[{"label":"TSA 의약품 안내","url":"https://www.tsa.gov/travel/security-screening/whatcanibring/medications"}],
-   "copy_url":"","verified_on":""},
-  {"slug":"uk-europe","name":"영국·유럽","status":"official","group":"미국·유럽·호주",
-   "rules":["영국은 100ml를 넘는 액상 약 용기에 처방 증빙(소견서·처방전)을 요구합니다. 시럽보다 포(sachet)·정제 형태로 구성했습니다.","국가별 세부 규정은 다르니 방문국 공식 자료를 확인하세요(유럽은 국가별 페이지를 추가해 관리).","에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."],
-   "sources":[{"label":"GOV.UK 휴대 수하물 필수 의약품·의료기기","url":"https://www.gov.uk/hand-luggage-restrictions/essential-medicines-and-medical-equipment"}],
-   "copy_url":"","verified_on":""},
-  {"slug":"australia","name":"호주","status":"official","group":"미국·유럽·호주",
-   "rules":["입국 시 의약품 소지 신고가 필요하며, 세부는 공식 출처에서 확인하세요.","원래 포장 그대로 소지하세요.","에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."],
-   "sources":[{"label":"호주 TGA / 관세청 안내","url":""}],
-   "copy_url":"","verified_on":""}
+  {
+   "slug": "japan",
+   "name": "일본",
+   "status": "official",
+   "group": "일본·싱가포르형(엄격)",
+   "rules": [
+    "일반의약품(OTC)은 2개월분 이내, 외용약은 품목당 24개 이내가 기준입니다.",
+    "각성제 원료 성분(에페드린·슈도에페드린 계열 등)과 코데인 함유 제품은 키트에서 제외했습니다.",
+    "원래 포장 그대로 소지하세요(소분·재포장 금지)."
+   ],
+   "sources": [
+    {
+     "kind": "ko",
+     "label": "주오사카 대한민국 총영사관 – 일본 의약품 반입 안내",
+     "url": "https://www.mofa.go.kr/jp-osaka-ko/brd/m_26891/view.do?seq=1945798"
+    },
+    {
+     "kind": "local",
+     "label": "일본 후생노동성(MHLW) – 医薬品等の個人輸入について",
+     "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/kojinyunyu/topics/tp010401-1.html"
+    },
+    {
+     "kind": "local",
+     "label": "후생노동성 긴키후생국 – 개인 휴대 수량 기준(PDF)",
+     "url": "https://kouseikyoku.mhlw.go.jp/kinki/yakuji/000207300.pdf"
+    },
+    {
+     "kind": "local",
+     "label": "후생노동성 마약단속부 – 마약·각성제 원료 휴대 입국 절차",
+     "url": "https://www.ncd.mhlw.go.jp/shinsei6.html"
+    }
+   ],
+   "copy_url": "",
+   "verified_on": ""
+  },
+  {
+   "slug": "singapore",
+   "name": "싱가포르",
+   "status": "official",
+   "group": "일본·싱가포르형(엄격)",
+   "rules": [
+    "니코틴 껌 등 니코틴 함유 제품과 껌류는 반입 제한 대상이라 키트에서 제외했습니다.",
+    "각성제 원료·코데인 함유 제품은 키트에서 제외했습니다.",
+    "원래 포장 그대로, 여행 기간 내 개인 사용량만 소지하세요."
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "label": "싱가포르 보건과학청(HSA) – Travelling with medications",
+     "url": "https://www.hsa.gov.sg/travelling-with-medication-and-medical-devices/personal-medications/"
+    },
+    {
+     "kind": "local",
+     "label": "HSA – 반입 요건 확인(Check requirements)",
+     "url": "https://hsa.gov.sg/personal-medication/check-requirements"
+    }
+   ],
+   "copy_url": "",
+   "verified_on": ""
+  },
+  {
+   "slug": "china",
+   "name": "중국",
+   "status": "secondary",
+   "group": "중국",
+   "rules": [
+    "외교부 공지 기준으로 정리했으며, 중국 측 OTC 수량 기준은 아직 직접 확인하지 못했습니다.",
+    "각성제 원료·코데인·에페드라 함유 제품은 키트에서 제외했습니다.",
+    "원래 포장 그대로, 개인 사용량 이내로 소지하세요."
+   ],
+   "sources": [
+    {
+     "kind": "ko",
+     "label": "주우한 총영사관 – 의약품(마약류·향정신성) 중국 반입 주의",
+     "url": "https://www.mofa.go.kr/cn-shenyang-ko/brd/m_26908/view.do?seq=2347763"
+    },
+    {
+     "kind": "local",
+     "label": "충칭시 정부 – 출입국 시 개인용 의약품 휴대 요건(영문)",
+     "url": "https://english.cq.gov.cn/services/entryandexit/FAQs/202606/t20260629_15782389.html"
+    }
+   ],
+   "copy_url": "",
+   "verified_on": ""
+  },
+  {
+   "slug": "thailand",
+   "name": "태국",
+   "status": "official",
+   "group": "동남아",
+   "rules": [
+    "개인 사용 의약품은 30일분 이내가 기준입니다.",
+    "원래 포장 그대로 소지하세요.",
+    "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "label": "태국 식품의약품청(Thai FDA) – Bringing of health products",
+     "url": "https://en.fda.moph.go.th/other/other-bringing-of-health-products"
+    },
+    {
+     "kind": "local",
+     "label": "Thai FDA – 마약류 의약품 휴대 허가 신청",
+     "url": "https://permitfortraveler.fda.moph.go.th/nct_permit_main/"
+    }
+   ],
+   "copy_url": "",
+   "verified_on": ""
+  },
+  {
+   "slug": "malaysia",
+   "name": "말레이시아",
+   "status": "official",
+   "group": "동남아",
+   "rules": [
+    "개인 사용 의약품은 1개월분 이내가 기준입니다(주말레이시아 한국대사관 안내 기준).",
+    "원래 포장 그대로 소지하세요.",
+    "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "sources": [
+    {
+     "kind": "ko",
+     "label": "주말레이시아 대한민국 대사관 – 의약품 반입 관련 안내",
+     "url": "https://www.mofa.go.kr/my-ko/brd/m_1923/view.do?seq=1347017"
+    },
+    {
+     "kind": "local",
+     "label": "말레이시아 관세청 – Travellers Guide",
+     "url": "https://www.customs.gov.my/en/individu/pengembara/travelers-guide"
+    },
+    {
+     "kind": "local",
+     "label": "말레이시아 보건부 약무국 – Poisons Act 1952 및 규정",
+     "url": "https://pharmacy.moh.gov.my/en/documents/poisons-act-1952-and-regulations.html"
+    }
+   ],
+   "copy_url": "",
+   "verified_on": ""
+  },
+  {
+   "slug": "vietnam",
+   "name": "베트남",
+   "status": "official",
+   "group": "동남아",
+   "rules": [
+    "비규제 의약품은 소매가 합계 200달러 이내 기준이 안내돼 있으나, 여행자 휴대품에 그대로 적용되는지는 불명확합니다.",
+    "원래 포장 그대로, 소량 개인용으로 소지하세요.",
+    "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "label": "주호주 베트남대사관 – Bringing medication into Viet Nam (베트남 관세청 정보)",
+     "url": "https://vietnamembassy.org.au/en-us/vietnam-visa/ArtMID/648/ArticleID/690"
+    }
+   ],
+   "copy_url": "",
+   "verified_on": ""
+  },
+  {
+   "slug": "philippines",
+   "name": "필리핀",
+   "status": "unverified",
+   "group": "동남아",
+   "rules": [
+    "수량 기준표는 공식 자료에서 확인하지 못했습니다. 개인 사용 소량, 원래 포장 원칙으로 구성했습니다.",
+    "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "label": "필리핀 외교부(주영국 대사관) – Bringing Drugs / Medicine into the Philippines",
+     "url": "https://londonpe.dfa.gov.ph/consular-matters/others/medicine"
+    },
+    {
+     "kind": "local",
+     "label": "필리핀 보건부·FDA·관세청 합동회람 제1호(2015) – WTO 게재본(PDF)",
+     "url": "https://www.importlicensing.wto.org/sites/default/files/members/117/DOH%20FDA%20BOC%20Joint%20Circular%20No.1%20-%20Importation%20Regulated%20Products%20For%20Personal%20Use_22.06.2015.pdf"
+    }
+   ],
+   "copy_url": "",
+   "verified_on": ""
+  },
+  {
+   "slug": "indonesia",
+   "name": "인도네시아",
+   "status": "unverified",
+   "group": "동남아",
+   "rules": [
+    "공식 규정을 직접 확인하지 못했습니다. 키트 구매 전 약사와 상담이 필요합니다.",
+    "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "label": "인도네시아 BPOM 규정 2023년 제28호(PDF, 인도네시아어)",
+     "url": "https://peraturan.go.id/files/peraturan-bpom-no-28-tahun-2023.pdf"
+    },
+    {
+     "kind": "local",
+     "label": "BPOM 법령정보(JDIH) – 규정 2023년 제28호",
+     "url": "https://jdih.pom.go.id/download/rule/1535/28/2023"
+    }
+   ],
+   "copy_url": "",
+   "verified_on": ""
+  },
+  {
+   "slug": "usa",
+   "name": "미국",
+   "status": "official",
+   "group": "미국·유럽·호주",
+   "rules": [
+    "개인 사용 소량을 원래 포장 그대로 소지하세요.",
+    "보안 검색에서 의학적으로 필요한 액상 약은 100ml를 넘어도 반입할 수 있으나, 검색 시 별도 신고가 필요합니다.",
+    "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "sources": [
+    {
+     "kind": "ko",
+     "label": "주애틀랜타 대한민국 총영사관 – 미국 입국 시 의약품 반입 안내",
+     "url": "https://www.mofa.go.kr/us-atlanta-ko/brd/m_22310/view.do?seq=299"
+    },
+    {
+     "kind": "local",
+     "label": "미국 교통보안청(TSA) – Medications",
+     "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/medications"
+    }
+   ],
+   "copy_url": "",
+   "verified_on": ""
+  },
+  {
+   "slug": "uk-europe",
+   "name": "영국·유럽",
+   "status": "official",
+   "group": "미국·유럽·호주",
+   "rules": [
+    "영국은 100ml를 넘는 액상 약 용기에 처방 증빙(소견서·처방전)을 요구합니다. 시럽보다 포(sachet)·정제 형태로 구성했습니다.",
+    "국가별 세부 규정은 다르니 방문국 공식 자료를 확인하세요(유럽은 국가별 페이지를 추가해 관리).",
+    "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "sources": [
+    {
+     "kind": "ko",
+     "label": "주벨기에 대한민국 대사관 – 벨기에 입국 시 의약품 반입 유의사항(유럽 참고)",
+     "url": "https://www.mofa.go.kr/be-ko/brd/m_21285/view.do?seq=507"
+    },
+    {
+     "kind": "local",
+     "label": "GOV.UK – 휴대 수하물 필수 의약품·의료기기",
+     "url": "https://www.gov.uk/hand-luggage-restrictions/essential-medicines-and-medical-equipment"
+    }
+   ],
+   "copy_url": "",
+   "verified_on": ""
+  },
+  {
+   "slug": "australia",
+   "name": "호주",
+   "status": "official",
+   "group": "미국·유럽·호주",
+   "rules": [
+    "입국 시 의약품 소지 신고가 필요하며, 세부는 공식 출처에서 확인하세요.",
+    "원래 포장 그대로 소지하세요.",
+    "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "label": "호주 치료용품청(TGA) – Entering Australia",
+     "url": "https://www.tga.gov.au/products/travelling-medicines-and-medical-devices/entering-australia"
+    },
+    {
+     "kind": "local",
+     "label": "호주 마약류관리청(ODC) – Entering Australia",
+     "url": "https://www.odc.gov.au/node/1215"
+    }
+   ],
+   "copy_url": "",
+   "verified_on": ""
+  }
  ]
 }
