@@ -88,6 +88,26 @@
    ],
    "kit": [
     "각성제 원료 성분(에페드린·슈도에페드린 계열 등)과 코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "ingredients": [
+    {
+     "name": "슈도에페드린·에페드린·메틸에페드린",
+     "rule": "제제 중 함량 10% 이하는 각성제 원료에서 제외. 10% 초과는 사전 허가 필요.",
+     "source": "도쿄도 각성제 원료 목록·후생노동성 마약단속부",
+     "check": false
+    },
+    {
+     "name": "코데인·디히드로코데인",
+     "rule": "일본 일반의약품 함유 제품은 \"가정마약(家庭麻薬)\"으로 따로 관리됩니다. 한국 제품에 같은 함량 기준(1% 이하)이 적용되는지는 원문 대조가 필요하며, 국문 공지는 사전 서류 검증이 필요하다고 안내합니다.",
+     "source": "나라현 게재 후생노동성 통지·주니가타 총영사관",
+     "check": true
+    },
+    {
+     "name": "덱스트로메토르판",
+     "rule": "반입 규제 근거를 찾지 못했습니다(일본 판매 규제 대상 성분 목록에도 없음).",
+     "source": "후생노동성 고시 목록",
+     "check": true
+    }
    ]
   },
   {
@@ -115,6 +135,11 @@
      "kind": "local",
      "label": "HSA – 반입 요건 확인(Check requirements)",
      "url": "https://hsa.gov.sg/personal-medication/check-requirements"
+    },
+    {
+     "kind": "local",
+     "label": "싱가포르 중앙마약국(CNB) – 에페드린·슈도에페드린 제제 회람 3",
+     "url": "https://www.cnb.gov.sg/drug-information/precursor-control/scheduled-substance/circular-3"
     }
    ],
    "verified_on": "2026-12-07",
@@ -143,6 +168,20 @@
    "kit": [
     "니코틴 껌 등 니코틴 함유 제품과 껌류는 반입 제한 대상이라 키트에서 제외했습니다.",
     "각성제 원료·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "ingredients": [
+    {
+     "name": "슈도에페드린·에페드린",
+     "rule": "개인 소비용이면 제품 내 총량 21.6g 이하까지 면제.",
+     "source": "싱가포르 중앙마약국(CNB) 회람 3",
+     "check": false
+    },
+    {
+     "name": "코데인·덱스트로메토르판",
+     "rule": "정제·캡슐 20개 초과 또는 1정당 30mg 초과, 액제 240ml 초과 등이면 HSA 사전 승인 필요.",
+     "source": "HSA 기준(국제수영연맹 안내문 인용)",
+     "check": true
+    }
    ]
   },
   {
@@ -197,6 +236,26 @@
    ],
    "kit": [
     "각성제 원료·코데인·에페드라 함유 제품은 키트에서 제외했습니다."
+   ],
+   "ingredients": [
+    {
+     "name": "슈도에페드린·에페드린·메틸에페드린",
+     "rule": "반입금지품. 함량 기준 없음.",
+     "source": "주우한 총영사관",
+     "check": false
+    },
+    {
+     "name": "덱스트로메토르판",
+     "rule": "단일 성분 제제는 2024년 7월 1일부터 제2류 정신약품으로 지정. 복합 감기약은 지정 대상이 아님.",
+     "source": "중국 국가약품감독관리국 공고(2024년 제54호) 관련 보도",
+     "check": true
+    },
+    {
+     "name": "코데인",
+     "rule": "마약류. 반입 금지(치료 목적은 처방·신고 필요).",
+     "source": "중국 충칭시 정부",
+     "check": false
+    }
    ]
   },
   {
@@ -224,6 +283,11 @@
      "kind": "local",
      "label": "Thai FDA – 마약류 의약품 휴대 허가 신청",
      "url": "https://permitfortraveler.fda.moph.go.th/nct_permit_main/"
+    },
+    {
+     "kind": "local",
+     "label": "Thai FDA – 해외 출국 여행자 안내(마약류·향정 분류 포함, PDF)",
+     "url": "https://permitfortraveler.fda.moph.go.th/nct_permit_main/Upload/Guidance for Travelers who travel out of Thailand_21092024.pdf"
     }
    ],
    "verified_on": "2026-12-07",
@@ -251,6 +315,26 @@
    ],
    "kit": [
     "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "ingredients": [
+    {
+     "name": "슈도에페드린",
+     "rule": "향정신성물질 제2류로 분류. 30일분 이내 + 의사 진단서·처방전 필요.",
+     "source": "태국 FDA 여행자 안내",
+     "check": false
+    },
+    {
+     "name": "코데인·디히드로코데인",
+     "rule": "마약 제2류. 태국 FDA 사전 허가(IC-2) 필요, 30일분 이내.",
+     "source": "태국 FDA 여행자 안내",
+     "check": false
+    },
+    {
+     "name": "덱스트로메토르판",
+     "rule": "태국 규제 목록에서 확인하지 못했습니다.",
+     "source": "약국 정리",
+     "check": true
+    }
    ]
   },
   {
@@ -273,6 +357,11 @@
      "kind": "local",
      "label": "말레이시아 보건부 약무국 – Poisons Act 1952 및 규정",
      "url": "https://pharmacy.moh.gov.my/en/documents/poisons-act-1952-and-regulations.html"
+    },
+    {
+     "kind": "local",
+     "label": "말레이시아 보건부 약무국 – Traveller's Guide Bringing Medication",
+     "url": "https://pharmacy.moh.gov.my/en/documents/travellers-guide-bringing-medication-malaysia.html"
     }
    ],
    "verified_on": "2026-12-07",
@@ -305,6 +394,26 @@
    ],
    "kit": [
     "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "ingredients": [
+    {
+     "name": "코데인",
+     "rule": "위험약물(Dangerous Drugs) 목록 성분. 입국 전 확인·입국 시 신고.",
+     "source": "주말레이시아 대사관",
+     "check": false
+    },
+    {
+     "name": "슈도에페드린·에페드린",
+     "rule": "수입 시 별도 허가 대상 성분이나, 여행자 휴대 기준은 공식 자료로 확인하지 못했습니다.",
+     "source": "말레이시아 보건부 서식(상업 수출입용)",
+     "check": true
+    },
+    {
+     "name": "덱스트로메토르판",
+     "rule": "보건부가 \"관리 제제\"로 따로 다루지만, 여행자 휴대 기준은 확인하지 못했습니다.",
+     "source": "말레이시아 보건부 서식(상업 수출용)",
+     "check": true
+    }
    ]
   },
   {
@@ -359,6 +468,26 @@
    ],
    "kit": [
     "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "ingredients": [
+    {
+     "name": "슈도에페드린·에페드린",
+     "rule": "전구물질 함유 의약품. 함량과 관계없이 해당. 10일분 이내 + 처방전 + 세관 신고.",
+     "source": "베트남 보건부 통지 19/2014·주호주 베트남대사관",
+     "check": false
+    },
+    {
+     "name": "코데인",
+     "rule": "마약성 의약품. 7일분 이내 + 처방전 + 세관 신고. 저함량 복합제 예외 여부는 미확인.",
+     "source": "주호주 베트남대사관",
+     "check": true
+    },
+    {
+     "name": "덱스트로메토르판",
+     "rule": "규제 목록에서 확인하지 못했습니다.",
+     "source": "약국 정리",
+     "check": true
+    }
    ]
   },
   {
@@ -386,6 +515,11 @@
      "kind": "local",
      "label": "필리핀 보건부·FDA·관세청 합동회람 제1호(2015) – WTO 게재본(PDF)",
      "url": "https://www.importlicensing.wto.org/sites/default/files/members/117/DOH%20FDA%20BOC%20Joint%20Circular%20No.1%20-%20Importation%20Regulated%20Products%20For%20Personal%20Use_22.06.2015.pdf"
+    },
+    {
+     "kind": "local",
+     "label": "필리핀 대법원 전자도서관 – 위험약물위원회 규정(에페드린·슈도에페드린 재분류)",
+     "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/47975"
     }
    ],
    "verified_on": "2026-12-07",
@@ -418,6 +552,26 @@
    ],
    "kit": [
     "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "ingredients": [
+    {
+     "name": "슈도에페드린·에페드린",
+     "rule": "원료와 이를 함유한 모든 제제가 \"위험약물(Dangerous Drugs)\"로 재분류(2005).",
+     "source": "필리핀 위험약물위원회 규정 2005년 제4호",
+     "check": false
+    },
+    {
+     "name": "코데인",
+     "rule": "위험약물 관리 대상으로 알려져 있으나 공식 원문은 확인하지 못했습니다.",
+     "source": "약국 정리",
+     "check": true
+    },
+    {
+     "name": "덱스트로메토르판",
+     "rule": "규제 목록에서 확인하지 못했습니다.",
+     "source": "약국 정리",
+     "check": true
+    }
    ]
   },
   {
@@ -473,6 +627,26 @@
    "kit": [
     "공식 규정을 직접 확인하지 못했습니다. 키트 구매 전 약사와 상담이 필요합니다.",
     "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "ingredients": [
+    {
+     "name": "슈도에페드린·에페드린",
+     "rule": "의약품 전구물질(Prekursor Farmasi)로 지정.",
+     "source": "인도네시아 BPOM 규정 2024년 제1호",
+     "check": false
+    },
+    {
+     "name": "코데인",
+     "rule": "마약류로 엄격 관리.",
+     "source": "인도네시아 BPOM 발표 보도",
+     "check": true
+    },
+    {
+     "name": "덱스트로메토르판",
+     "rule": "오남용 관리 성분으로 언급되나 여행자 기준은 확인하지 못했습니다.",
+     "source": "인도네시아 국영방송 보도",
+     "check": true
+    }
    ]
   },
   {
@@ -527,6 +701,20 @@
    ],
    "kit": [
     "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "ingredients": [
+    {
+     "name": "코데인·슈도에페드린",
+     "rule": "국문 공지가 주의 성분으로 명시. 원래 용기·영문 처방전 권장.",
+     "source": "주애틀랜타 총영사관",
+     "check": false
+    },
+    {
+     "name": "덱스트로메토르판",
+     "rule": "별도 규제 근거를 찾지 못했습니다.",
+     "source": "약국 정리",
+     "check": true
+    }
    ]
   },
   {
@@ -544,6 +732,11 @@
      "kind": "local",
      "label": "GOV.UK – 휴대 수하물 필수 의약품·의료기기",
      "url": "https://www.gov.uk/hand-luggage-restrictions/essential-medicines-and-medical-equipment"
+    },
+    {
+     "kind": "local",
+     "label": "GOV.UK – Controlled drugs: personal licences",
+     "url": "https://www.gov.uk/guidance/controlled-drugs-personal-licences"
     }
    ],
    "verified_on": "2026-12-07",
@@ -576,6 +769,20 @@
    ],
    "kit": [
     "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "ingredients": [
+    {
+     "name": "코데인(저함량 일반의약품)",
+     "rule": "영국 규정 5군(Schedule 5)이면 개인 수입 면허 없이 휴대 가능.",
+     "source": "GOV.UK 마약류 개인 면허 안내",
+     "check": false
+    },
+    {
+     "name": "슈도에페드린·덱스트로메토르판",
+     "rule": "영국 규제 목록에서 확인하지 못했습니다. 유럽 다른 나라는 따로 확인 필요.",
+     "source": "약국 정리",
+     "check": true
+    }
    ]
   },
   {
@@ -603,6 +810,11 @@
      "kind": "local",
      "label": "호주 마약류관리청(ODC) – Entering Australia",
      "url": "https://www.odc.gov.au/node/1215"
+    },
+    {
+     "kind": "local",
+     "label": "호주 Smartraveller – Medication",
+     "url": "https://www.smartraveller.gov.au/before-you-go/health/medications"
     }
    ],
    "verified_on": "2026-12-07",
@@ -630,6 +842,26 @@
    ],
    "kit": [
     "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+   ],
+   "ingredients": [
+    {
+     "name": "코데인",
+     "rule": "함량과 관계없이 약 이름이 적힌 처방전 또는 의사 소견서 필요.",
+     "source": "호주 마약류관리청(ODC)",
+     "check": false
+    },
+    {
+     "name": "슈도에페드린",
+     "rule": "호주 정부가 출국 전 확인할 의약품으로 명시. 여행자 기준 수치는 확인하지 못했습니다.",
+     "source": "호주 외교통상부 Smartraveller",
+     "check": true
+    },
+    {
+     "name": "덱스트로메토르판",
+     "rule": "규제 근거를 찾지 못했습니다.",
+     "source": "약국 정리",
+     "check": true
+    }
    ]
   }
  ]
