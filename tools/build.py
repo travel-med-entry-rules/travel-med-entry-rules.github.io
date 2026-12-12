@@ -12,6 +12,7 @@ def link(u,t): return f'<a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</
 def page(c):
     s,col=ST[c['status']]
     ko=''.join(f"<li>{link(x['url'],x['label'])}</li>" for x in c['sources'] if x.get('kind')=='ko')
+    if not ko: ko=f"<li>{link('https://www.0404.go.kr','외교부 해외안전여행 – 국가별 안내')} <span class='src'>(이 나라 전용 국문 공지는 찾지 못했습니다)</span></li>"
     lo=''.join(f"<li>{link(x['url'],x['label'])}</li>" for x in c['sources'] if x.get('kind')!='ko')
     d=e(c['verified_on']) if c['verified_on'] else '<span class="todo">미입력</span>'
     summ=''.join(f'<li{" class=chk" if x["check"] else ""}>{"확인 필요: " if x["check"] else ""}{e(x["text"])} <span class="src">— {e(x["source"])}</span></li>' for x in c['summary'])

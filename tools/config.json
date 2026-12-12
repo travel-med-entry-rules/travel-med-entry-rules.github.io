@@ -725,7 +725,7 @@
     },
     {
       "slug": "uk-europe",
-      "name": "영국·유럽",
+      "name": "유럽 공통(EU·솅겐)",
       "status": "official",
       "group": "미국·유럽·호주",
       "sources": [
@@ -736,58 +736,517 @@
         },
         {
           "kind": "local",
-          "label": "GOV.UK – 휴대 수하물 필수 의약품·의료기기",
-          "url": "https://www.gov.uk/hand-luggage-restrictions/essential-medicines-and-medical-equipment"
+          "label": "EUR-Lex – EU 규정 111/2005 요약(전구물질 대외무역, 4범주)",
+          "url": "https://eur-lex.europa.eu/summary/EN/legissum:120302_2"
+        },
+        {
+          "kind": "local",
+          "label": "EUR-Lex – EU 규정 1259/2013(에페드린·슈도에페드린 의약품 4범주 신설)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2013/1259/oj"
+        },
+        {
+          "kind": "local",
+          "label": "독일 연방의약품청(BfArM) – 솅겐 제75조 증명서 안내",
+          "url": "https://bfarm.de/EN/Federal-Opium-Agency/Narcotic-drugs/Travelling-with-narcotic-drugs/_node.html"
+        }
+      ],
+      "verified_on": "2026-12-12",
+      "summary": [
+        {
+          "text": "유럽 주요국은 공통적으로 일반 의약품을 개인 사용량(체류 기간, 보통 최대 3개월분) 이내라면 신고·허가 없이 반입할 수 있습니다.",
+          "source": "각국 세관·보건 당국",
+          "check": false
+        },
+        {
+          "text": "미국·호주처럼 '모든 의약품 신고' 의무는 없습니다. 다만 세관이 물으면 본인 약임을 설명할 수 있도록 원래 포장과 영문 안내문을 함께 두세요.",
+          "source": "각국 세관·약국 정리",
+          "check": false
+        },
+        {
+          "text": "마약류·향정신성 성분(강한 진통제, 수면제, ADHD 약 등)만 따로 관리합니다. 솅겐 국가 거주자는 제75조 증명서(최대 30일분)를 쓰고, 한국에서 출발하는 여행자는 처방전·영문 의사 소견서를 지참합니다.",
+          "source": "BfArM·각국 공식 안내",
+          "check": false
+        },
+        {
+          "text": "EU 전구물질 규정은 완제 의약품을 규제 대상에서 제외합니다. 슈도에페드린 함유 의약품(4범주)은 EU 밖으로의 수출·경유 무역만 통제하며, 여행자의 개인 휴대분과는 관련이 없습니다.",
+          "source": "EU 규정 111/2005·1259/2013",
+          "check": false
+        },
+        {
+          "text": "나라별 세부 기준은 아래 나라별 페이지에서 확인하세요.",
+          "source": "약국 정리",
+          "check": false
+        }
+      ],
+      "kit": [],
+      "ingredients": [
+        {
+          "name": "슈도에페드린·메틸에페드린",
+          "rule": "마약류·향정신성의약품이 아닙니다. 슈도에페드린은 마약 원료(전구물질)로 관리되지만 EU 전구물질 규정은 완제 의약품을 규제 대상에서 제외하고, 의약품 관련 4범주는 EU 밖으로의 수출·경유 무역만 통제합니다. 개인 사용량은 일반 의약품 기준을 따릅니다.",
+          "source": "EU 규정 111/2005·1259/2013",
+          "check": false
+        },
+        {
+          "name": "메틸에페드린",
+          "rule": "유엔 1988 협약 Table I과 영국 전구물질 목록에는 없습니다(전구물질로 지정한 곳은 미국). EU 부속서 원문은 직접 확인하지 못했습니다.",
+          "source": "INCB·GOV.UK",
+          "check": true
+        },
+        {
+          "name": "덱스트로메토르판",
+          "rule": "유럽 마약류 목록 대상이 아니며 일반 의약품 기준(개인 사용량)을 따릅니다.",
+          "source": "약국 정리",
+          "check": true
+        },
+        {
+          "name": "코데인",
+          "rule": "마약류로 관리됩니다. 처방전·의사 소견서가 필요하며, 이 세트에는 들어 있지 않습니다.",
+          "source": "각국 공식 안내",
+          "check": false
+        }
+      ]
+    },
+    {
+      "slug": "uk",
+      "name": "영국",
+      "status": "official",
+      "group": "미국·유럽·호주",
+      "sources": [
+        {
+          "kind": "local",
+          "label": "GOV.UK – Take medicine in or out of the UK",
+          "url": "https://www.gov.uk/take-medicine-in-or-out-uk"
         },
         {
           "kind": "local",
           "label": "GOV.UK – Controlled drugs: personal licences",
           "url": "https://www.gov.uk/guidance/controlled-drugs-personal-licences"
+        },
+        {
+          "kind": "local",
+          "label": "GOV.UK – 휴대 수하물 필수 의약품·의료기기",
+          "url": "https://www.gov.uk/hand-luggage-restrictions/essential-medicines-and-medical-equipment"
+        },
+        {
+          "kind": "local",
+          "label": "GOV.UK – 전구물질 범주·CN 코드 목록",
+          "url": "https://www.gov.uk/government/publications/drug-precursor-chemicals-category-and-cn-codes/drug-precursor-chemicals-category-and-cn-codes"
+        },
+        {
+          "kind": "local",
+          "label": "MHRA – 슈도에페드린·에페드린 판매 제한",
+          "url": "https://www.gov.uk/drug-safety-update/pseudoephedrine-and-ephedrine-regular-review-of-minimising-risk-of-misuse-in-the-uk"
         }
       ],
-      "verified_on": "2026-12-07",
+      "verified_on": "2026-12-12",
       "summary": [
         {
-          "text": "(영국) 여정에 필요한 필수 의약품은 100ml를 넘어도 기내에 가져갈 수 있습니다.",
+          "text": "마약류 성분이 없는 의약품은 내무부 허가 대상이 아니며, 의약품청(MHRA) 규정에 따라 개인 사용량을 가져갈 수 있습니다.",
           "source": "GOV.UK",
           "check": false
         },
         {
-          "text": "(영국) 100ml를 넘는 액상 약만 처방 증빙(의사 소견서 또는 처방전 사본)이 필요하며, 정제는 필요 없습니다.",
+          "text": "마약류 성분 의약품은 처방전·의사 소견서가 필요하고, 3개월분을 넘으면 개인 허가(personal licence)를 신청해야 합니다.",
           "source": "GOV.UK",
           "check": false
         },
         {
-          "text": "(영국) 마약류 성분이 든 의약품은 별도 규정이 적용됩니다.",
+          "text": "여정에 필요한 필수 의약품은 100ml를 넘어도 기내에 가져갈 수 있습니다. 100ml를 넘는 액상 약만 처방 증빙이 필요합니다.",
           "source": "GOV.UK",
           "check": false
-        },
-        {
-          "text": "(벨기에) 모르핀·메틸페니데이트·메타돈 등 규제 목록 성분이 든 약은 영문 처방전 또는 정부 인증 증명서를 지참해야 하며, 최대 3개월분입니다.",
-          "source": "주벨기에 대사관",
-          "check": false
-        },
-        {
-          "text": "유럽은 나라마다 규정이 다릅니다. 방문국 공식 자료를 따로 확인하세요.",
-          "source": "약국 정리",
-          "check": true
         }
       ],
-      "kit": [
-        "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
-      ],
+      "kit": [],
       "ingredients": [
         {
-          "name": "코데인(저함량 일반의약품)",
-          "rule": "영국 규정 5군(Schedule 5)이면 개인 수입 면허 없이 휴대 가능.",
-          "source": "GOV.UK 마약류 개인 면허 안내",
+          "name": "슈도에페드린",
+          "rule": "영국 국내 전구물질 규제는 의약품을 제외하고, 의약품 관련 4범주는 수출 허가만 필요합니다. 영국 약국에서도 일반약으로 판매합니다(1회 판매 슈도에페드린 720mg 이하).",
+          "source": "GOV.UK·MHRA",
           "check": false
         },
         {
-          "name": "슈도에페드린·덱스트로메토르판",
-          "rule": "영국 규제 목록에서 확인하지 못했습니다. 유럽 다른 나라는 따로 확인 필요.",
-          "source": "약국 정리",
+          "name": "메틸에페드린",
+          "rule": "영국 전구물질 1범주 목록에 없습니다.",
+          "source": "GOV.UK 전구물질 목록",
+          "check": false
+        },
+        {
+          "name": "코데인(저함량 일반의약품)",
+          "rule": "영국 규정 5군(Schedule 5)이면 개인 수입 면허 없이 휴대할 수 있습니다.",
+          "source": "GOV.UK 마약류 개인 면허 안내",
+          "check": false
+        }
+      ]
+    },
+    {
+      "slug": "france",
+      "name": "프랑스",
+      "status": "official",
+      "group": "미국·유럽·호주",
+      "sources": [
+        {
+          "kind": "local",
+          "label": "프랑스 세관(douane.gouv.fr) – Le transport de médicaments en France par des particuliers",
+          "url": "https://douane.gouv.fr/fiche/le-transport-de-medicaments-en-france-par-des-particuliers"
+        },
+        {
+          "kind": "local",
+          "label": "프랑스 세관 – Vous voyagez avec des médicaments",
+          "url": "https://www.douane.gouv.fr/demarche/vous-voyagez-avec-des-medicaments"
+        },
+        {
+          "kind": "local",
+          "label": "프랑스 의약품청(ANSM) – 슈도에페드린 처방 의무화(2024.12.11)",
+          "url": "https://ansm.sante.fr/actualites/rhume-ordonnance-obligatoire-pour-toute-dispensation-de-medicament-a-base-de-pseudoephedrine"
+        }
+      ],
+      "verified_on": "2026-12-12",
+      "summary": [
+        {
+          "text": "개인 사용량은 처방전에 적힌 치료 기간, 처방전이 없으면 3개월분까지입니다.",
+          "source": "프랑스 세관",
+          "check": false
+        },
+        {
+          "text": "개인 사용량을 넘으면 반입 자체가 금지됩니다.",
+          "source": "프랑스 세관",
+          "check": false
+        },
+        {
+          "text": "마약류·향정신성 의약품은 개인 치료 목적 수량이어야 하고, 비솅겐 국가에서 입국할 때는 유효한 처방전 원본이 필요합니다.",
+          "source": "프랑스 세관",
+          "check": false
+        }
+      ],
+      "kit": [],
+      "ingredients": [
+        {
+          "name": "슈도에페드린",
+          "rule": "반입은 일반 의약품 기준(개인 사용량)을 따릅니다. 다만 프랑스 현지에서는 2024년 12월 11일부터 처방전이 있어야 살 수 있는 전문약입니다.",
+          "source": "프랑스 세관·ANSM",
+          "check": false
+        },
+        {
+          "name": "코데인",
+          "rule": "마약류로 관리됩니다. 처방전·의사 소견서가 필요하며, 이 세트에는 들어 있지 않습니다.",
+          "source": "각국 공식 안내",
+          "check": false
+        }
+      ]
+    },
+    {
+      "slug": "germany",
+      "name": "독일",
+      "status": "official",
+      "group": "미국·유럽·호주",
+      "sources": [
+        {
+          "kind": "local",
+          "label": "독일 연방보건부(BMG) – Einfuhr von Arzneimitteln bei der Einreise nach Deutschland",
+          "url": "https://www.bundesgesundheitsministerium.de/arzneimittel-aus-dem-ausland"
+        },
+        {
+          "kind": "local",
+          "label": "독일 세관(zoll.de) – Medicinal products and narcotics",
+          "url": "https://www.zoll.de/EN/Private-individuals/Travel/Leaving-Germany/Restrictions/Medicinal-products-and-narcotics/medicinal-products-and-narcotics_node.html"
+        },
+        {
+          "kind": "local",
+          "label": "독일 연방의약품청(BfArM) – Travelling with narcotic drugs",
+          "url": "https://bfarm.de/EN/Federal-Opium-Agency/Narcotic-drugs/Travelling-with-narcotic-drugs/_node.html"
+        }
+      ],
+      "verified_on": "2026-12-12",
+      "summary": [
+        {
+          "text": "입국 시 통상적인 개인 사용량(의약품법 제73조 2항)은 반입할 수 있으며, 용법 기준 최대 3개월분입니다.",
+          "source": "독일 연방보건부",
+          "check": false
+        },
+        {
+          "text": "독일에서 허가되지 않은 의약품도 여행 중 개인 사용분이면 반입 금지 대상이 아닙니다.",
+          "source": "독일 연방보건부",
+          "check": false
+        },
+        {
+          "text": "전문약·일반약, EU·비EU 출발 여부와 관계없이 같은 기준이 적용됩니다.",
+          "source": "독일 소비자센터",
+          "check": false
+        },
+        {
+          "text": "마약류(BtM)는 의사 처방·증명서가 있어야 하며 여행 기간에 맞는 양만 가능합니다.",
+          "source": "독일 연방보건부",
+          "check": false
+        }
+      ],
+      "kit": [],
+      "ingredients": [
+        {
+          "name": "슈도에페드린",
+          "rule": "마약류가 아니며 일반 의약품 기준을 따릅니다. 독일 약국에서도 처방전 없이 판매합니다(약국 전용 일반약).",
+          "source": "독일 연방보건부·약국 정리",
+          "check": false
+        },
+        {
+          "name": "코데인",
+          "rule": "마약류로 관리됩니다. 처방전·의사 소견서가 필요하며, 이 세트에는 들어 있지 않습니다.",
+          "source": "각국 공식 안내",
+          "check": false
+        }
+      ]
+    },
+    {
+      "slug": "italy",
+      "name": "이탈리아",
+      "status": "secondary",
+      "group": "미국·유럽·호주",
+      "sources": [
+        {
+          "kind": "local",
+          "label": "이탈리아 보건부 – Travelling internationally with medicines containing controlled drugs",
+          "url": "https://www.salute.gov.it/new/en/tema/medicinali-stupefacenti-e-precursori-di-droghe/travelling-internationally-medicines-containing/"
+        },
+        {
+          "kind": "local",
+          "label": "이탈리아 관세청(ADM) – 여행자 세관 안내(Traveller's customs charter, PDF)",
+          "url": "https://www.adm.gov.it/portale/documents/20182/909438/cre-2016Travellers_customs-charter_2019_website.pdf/8320bb22-f5c3-4b26-84f9-2b75de399ab9"
+        }
+      ],
+      "verified_on": "2026-12-12",
+      "summary": [
+        {
+          "text": "일반의약품(예: 파라세타몰)의 개인 사용분은 반입 제한이 없다고 안내됩니다. 이탈리아 정부 원문에서는 직접 확인하지 못했습니다.",
+          "source": "현지 언론(The Local)",
           "check": true
+        },
+        {
+          "text": "국제 규제 성분(마약류·향정신성)이 든 약은 보건부가 정한 증빙 서류(처방전 등)가 필요합니다.",
+          "source": "이탈리아 보건부",
+          "check": false
+        }
+      ],
+      "kit": [],
+      "ingredients": [
+        {
+          "name": "슈도에페드린·메틸에페드린",
+          "rule": "마약류·향정신성의약품이 아닙니다. 슈도에페드린은 마약 원료(전구물질)로 관리되지만 EU 전구물질 규정은 완제 의약품을 규제 대상에서 제외하고, 의약품 관련 4범주는 EU 밖으로의 수출·경유 무역만 통제합니다. 개인 사용량은 일반 의약품 기준을 따릅니다.",
+          "source": "EU 규정 111/2005·1259/2013",
+          "check": false
+        },
+        {
+          "name": "코데인",
+          "rule": "마약류로 관리됩니다. 처방전·의사 소견서가 필요하며, 이 세트에는 들어 있지 않습니다.",
+          "source": "각국 공식 안내",
+          "check": false
+        }
+      ]
+    },
+    {
+      "slug": "netherlands",
+      "name": "네덜란드",
+      "status": "official",
+      "group": "미국·유럽·호주",
+      "sources": [
+        {
+          "kind": "local",
+          "label": "네덜란드 세관(Belastingdienst) – Medicines",
+          "url": "https://belastingdienst.nl/wps/wcm/connect/bldcontenten/belastingdienst/individuals/abroad_and_customs/restricted_prohibited_import_export/medicines"
+        },
+        {
+          "kind": "local",
+          "label": "네덜란드 정부 – 의약품을 가지고 해외여행(아편법 대상 확인)",
+          "url": "https://www.government.nl/topics/medicines/question-and-answer/can-i-take-my-medication-abroad"
+        }
+      ],
+      "verified_on": "2026-12-12",
+      "summary": [
+        {
+          "text": "본인 사용분만 반입할 수 있으며, 세관이 본인 약이라는 증빙을 요구할 수 있습니다.",
+          "source": "네덜란드 세관",
+          "check": false
+        },
+        {
+          "text": "아편법(Opiumwet) 대상 의약품(강한 진통제, 수면제, ADHD 약 등)은 공식 서류가 필요합니다.",
+          "source": "네덜란드 세관·정부",
+          "check": false
+        }
+      ],
+      "kit": [],
+      "ingredients": [
+        {
+          "name": "슈도에페드린·메틸에페드린",
+          "rule": "마약류·향정신성의약품이 아닙니다. 슈도에페드린은 마약 원료(전구물질)로 관리되지만 EU 전구물질 규정은 완제 의약품을 규제 대상에서 제외하고, 의약품 관련 4범주는 EU 밖으로의 수출·경유 무역만 통제합니다. 개인 사용량은 일반 의약품 기준을 따릅니다.",
+          "source": "EU 규정 111/2005·1259/2013",
+          "check": false
+        },
+        {
+          "name": "코데인",
+          "rule": "마약류로 관리됩니다. 처방전·의사 소견서가 필요하며, 이 세트에는 들어 있지 않습니다.",
+          "source": "각국 공식 안내",
+          "check": false
+        }
+      ]
+    },
+    {
+      "slug": "spain",
+      "name": "스페인",
+      "status": "official",
+      "group": "미국·유럽·호주",
+      "sources": [
+        {
+          "kind": "local",
+          "label": "스페인 국세청(Agencia Tributaria) – Medicines, medical devices and cosmetics",
+          "url": "https://sede.agenciatributaria.gob.es/Sede/en_gb/viajeros-trabajadores-desplazados-fronterizos/viajeros/medicamentos-productos-sanitarios-cosmeticos.html"
+        },
+        {
+          "kind": "local",
+          "label": "스페인 의약품청(AEMPS) – 마약류·향정신성 의약품 여행자 허가",
+          "url": "https://www.aemps.gob.es/medicamentos-de-uso-humano/estupefacientes-y-psicotropos/certificados-y-permisos-para-el-transporte-de-medicamentos-estupefacientes-y-psicotropos-por-viajeros-en-tratamiento-medico/"
+        },
+        {
+          "kind": "local",
+          "label": "주멜버른 스페인 영사관 – 처방약 가지고 스페인 여행(스페인어)",
+          "url": "https://www.exteriores.gob.es/Consulados/melbourne/es/Comunicacion/Noticias/Paginas/Articulos/20200104-NOTI.aspx"
+        }
+      ],
+      "verified_on": "2026-12-12",
+      "summary": [
+        {
+          "text": "개인 사용 목적의 의약품은 사전 검사 대상이 아니며, 수량·용도에 따라 확인할 수 있습니다.",
+          "source": "스페인 국세청",
+          "check": false
+        },
+        {
+          "text": "마약류·향정신성 성분이 없는 의약품은 반입 허가가 필요 없습니다.",
+          "source": "스페인 영사관",
+          "check": false
+        },
+        {
+          "text": "마약류·향정신성 의약품은 비솅겐 국가에서 입국할 때 AEMPS 사전 허가가 필요하며, 최대 3개월분입니다.",
+          "source": "AEMPS",
+          "check": false
+        }
+      ],
+      "kit": [],
+      "ingredients": [
+        {
+          "name": "슈도에페드린·메틸에페드린",
+          "rule": "마약류·향정신성의약품이 아닙니다. 슈도에페드린은 마약 원료(전구물질)로 관리되지만 EU 전구물질 규정은 완제 의약품을 규제 대상에서 제외하고, 의약품 관련 4범주는 EU 밖으로의 수출·경유 무역만 통제합니다. 개인 사용량은 일반 의약품 기준을 따릅니다.",
+          "source": "EU 규정 111/2005·1259/2013",
+          "check": false
+        },
+        {
+          "name": "코데인",
+          "rule": "마약류로 관리됩니다. 처방전·의사 소견서가 필요하며, 이 세트에는 들어 있지 않습니다.",
+          "source": "각국 공식 안내",
+          "check": false
+        }
+      ]
+    },
+    {
+      "slug": "czechia",
+      "name": "체코",
+      "status": "official",
+      "group": "미국·유럽·호주",
+      "sources": [
+        {
+          "kind": "local",
+          "label": "체코 관세청 – 수입 수량 한도(의약품: 개인 사용량)",
+          "url": "https://celnisprava.gov.cz/en/dane/informace-pro-fyzicke-osoby/Pages/quantity-limits-regarding-imports-of-goods-for-natural-persons.aspx"
+        },
+        {
+          "kind": "local",
+          "label": "체코 관세청 프라하 공항 – Information for passengers",
+          "url": "https://celnisprava.gov.cz/cz/celni-urad-praha-ruzyne/aktuality/Stranky/information-for-passengers.aspx"
+        },
+        {
+          "kind": "ko",
+          "label": "주시드니 체코 총영사관 – Travelling with medication",
+          "url": "https://mzv.gov.cz/sydney/en/visa_consular_information/travel_information/travelling_with_medication$1325.html"
+        }
+      ],
+      "verified_on": "2026-12-12",
+      "summary": [
+        {
+          "text": "본인 사용량과 체류 기간에 맞는 양이면 면세로 반입할 수 있습니다.",
+          "source": "체코 관세청",
+          "check": false
+        },
+        {
+          "text": "의사 소견서 지참을 권장하며, 세관에서 신고할 것이 있느냐고 물으면 신고하고 소견서를 보여 주라고 안내합니다.",
+          "source": "체코 외교부",
+          "check": false
+        },
+        {
+          "text": "국제 규제 성분 의약품은 처방 용량과 체류 기간에 맞는 양만 가능합니다.",
+          "source": "체코 보건부",
+          "check": false
+        }
+      ],
+      "kit": [],
+      "ingredients": [
+        {
+          "name": "슈도에페드린·메틸에페드린",
+          "rule": "마약류·향정신성의약품이 아닙니다. 슈도에페드린은 마약 원료(전구물질)로 관리되지만 EU 전구물질 규정은 완제 의약품을 규제 대상에서 제외하고, 의약품 관련 4범주는 EU 밖으로의 수출·경유 무역만 통제합니다. 개인 사용량은 일반 의약품 기준을 따릅니다.",
+          "source": "EU 규정 111/2005·1259/2013",
+          "check": false
+        },
+        {
+          "name": "코데인",
+          "rule": "마약류로 관리됩니다. 처방전·의사 소견서가 필요하며, 이 세트에는 들어 있지 않습니다.",
+          "source": "각국 공식 안내",
+          "check": false
+        }
+      ]
+    },
+    {
+      "slug": "austria",
+      "name": "오스트리아",
+      "status": "official",
+      "group": "미국·유럽·호주",
+      "sources": [
+        {
+          "kind": "local",
+          "label": "오스트리아 재무부(BMF) – 의약품 반입 규정",
+          "url": "https://www.bmf.gv.at/themen/zoll/reise/einfuhrverbote-einfuhrbeschraenkungen/arzneimittel.html"
+        },
+        {
+          "kind": "local",
+          "label": "오스트리아 사회보건부 – Taking medication abroad",
+          "url": "https://www.sozialministerium.gv.at/en/Topics/Health/Information-for-travellers/Taking-medication-abroad.html"
+        }
+      ],
+      "verified_on": "2026-12-12",
+      "summary": [
+        {
+          "text": "외국 거주자는 여행 중 필요한 개인 사용분을 반입할 수 있습니다.",
+          "source": "오스트리아 재무부",
+          "check": false
+        },
+        {
+          "text": "'해외 구입 약은 품목당 3상자까지' 규칙은 오스트리아 거주자가 귀국할 때만 적용됩니다.",
+          "source": "오스트리아 재무부",
+          "check": false
+        },
+        {
+          "text": "솅겐 국가 간에는 중독성 성분 처방약에 제75조 증명서(최대 30일)가 필요합니다.",
+          "source": "오스트리아 사회보건부",
+          "check": false
+        }
+      ],
+      "kit": [],
+      "ingredients": [
+        {
+          "name": "슈도에페드린·메틸에페드린",
+          "rule": "마약류·향정신성의약품이 아닙니다. 슈도에페드린은 마약 원료(전구물질)로 관리되지만 EU 전구물질 규정은 완제 의약품을 규제 대상에서 제외하고, 의약품 관련 4범주는 EU 밖으로의 수출·경유 무역만 통제합니다. 개인 사용량은 일반 의약품 기준을 따릅니다.",
+          "source": "EU 규정 111/2005·1259/2013",
+          "check": false
+        },
+        {
+          "name": "코데인",
+          "rule": "마약류로 관리됩니다. 처방전·의사 소견서가 필요하며, 이 세트에는 들어 있지 않습니다.",
+          "source": "각국 공식 안내",
+          "check": false
         }
       ]
     },
@@ -909,6 +1368,14 @@
       "countries": [
         "usa",
         "uk-europe",
+        "uk",
+        "france",
+        "germany",
+        "italy",
+        "netherlands",
+        "spain",
+        "czechia",
+        "austria",
         "australia"
       ]
     }
