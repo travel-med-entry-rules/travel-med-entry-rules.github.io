@@ -1314,6 +1314,11 @@
           "kind": "local",
           "label": "INCB 게재 – 이탈리아 통제약물 여행자 기준(2025, PDF)",
           "url": "https://www.incb.org/incb/uploads/documents/Travellers/files/ITA_ENG_2025.pdf"
+        },
+        {
+          "kind": "local",
+          "label": "밀라노·코르티나 2026 세관·화물 지침 §6.4.3(이탈리아 보건부 협력, PDF 42~43쪽)",
+          "url": "https://gstatic.olympics.com/s3/mc2026/documents/Documents/Section%201/Customs%20and%20Freight%20Forwarding%20Guide_V2_IT.pdf#page=44"
         }
       ],
       "verified_on": "2026-12-23",
@@ -1324,9 +1329,14 @@
           "check": false
         },
         {
-          "text": "국제 규제 성분(마약류·향정신성)이 든 약은 보건부가 정한 증빙 서류가 필요하며, 30일분 기준이 적용됩니다.",
-          "source": "이탈리아 보건부·INCB 게재 이탈리아 안내(2025)",
-          "check": true
+          "text": "마약류·향정·도핑 물질이 아닌 의약품은 처방약이든 일반약이든 별도 서류가 필요 없습니다. 다만 개인 치료용 약 30일분을 크게 넘으면 국경 당국이 용법이 적힌 처방전을 요청할 수 있습니다.",
+          "source": "밀라노·코르티나 2026 세관 지침(이탈리아 보건부 협력) §6.4.3",
+          "check": false
+        },
+        {
+          "text": "마약류·향정신성의약품은 본국 처방전과 거주국 보건 당국이 확인한 의사 증명서를 갖추고, 최대 30일분까지 휴대할 수 있습니다.",
+          "source": "밀라노·코르티나 2026 세관 지침(이탈리아 보건부 협력) §6.4.3",
+          "check": false
         }
       ],
       "kit": [],
@@ -1347,7 +1357,7 @@
       "glance": {
         "qty": "체류 기간에 맞는 양",
         "caution": "마약류·향정신성 성분 (30일분)",
-        "docs": "처방약은 영문 이상 처방전",
+        "docs": "일반 의약품은 서류 불필요 (30일분 초과 시 처방전 요청 가능)",
         "declare": "요청 시 처방전 제시"
       }
     },
