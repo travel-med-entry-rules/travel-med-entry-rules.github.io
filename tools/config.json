@@ -1577,18 +1577,33 @@
           "kind": "local",
           "label": "오스트리아 사회보건부 – Reisen nach Österreich(마약류 의약품)",
           "url": "https://www.sozialministerium.gv.at/Themen/Gesundheit/Reiseinformationen/Reisen-nach-%C3%96sterreich/"
+        },
+        {
+          "kind": "local",
+          "label": "오스트리아 의약품수입법(AWEG 2010) – 법령 전문(RIS)",
+          "url": "https://ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006868"
+        },
+        {
+          "kind": "local",
+          "label": "오스트리아 재무부 – 의약품 수입 세관 실무지침(PDF, 18쪽)",
+          "url": "https://findok.bmf.gv.at/findok/iwg/48/48238/48238.7.pdf#page=18"
         }
       ],
       "verified_on": "2026-12-23",
       "summary": [
         {
-          "text": "외국 거주자는 여행 중 필요한 개인 사용분을 반입할 수 있습니다.",
-          "source": "오스트리아 재무부",
+          "text": "해외 거주 여행자는 여행 중 필요한 개인 사용량을 별도 수입 허가 없이 휴대할 수 있습니다.",
+          "source": "오스트리아 의약품수입법(AWEG 2010) 제11조·재무부 세관 실무지침",
           "check": false
         },
         {
-          "text": "'해외 구입 약은 품목당 3상자까지' 규칙은 오스트리아 거주자가 귀국할 때만 적용됩니다.",
-          "source": "오스트리아 재무부",
+          "text": "'해외 구입 약은 품목당 3상자까지' 규칙은 오스트리아 거주자와 다른 EU 회원국 거주자에게 적용됩니다. 한국 등 비EU 거주자는 통상적인 개인 필요량 기준입니다.",
+          "source": "오스트리아 재무부 세관 실무지침(2.3.9)",
+          "check": false
+        },
+        {
+          "text": "오스트리아 처방의무 기준으로 처방약(rezeptpflichtig)인 의약품은 사회보건부 여행 안내에서 개인 필요량임을 보여 줄 담당 의사 확인서를 지참하도록 안내합니다. 의약품수입법 제11조와 재무부 세관 실무지침에는 이 서류 요건이 없습니다.",
+          "source": "오스트리아 사회보건부·의약품수입법·재무부 세관 실무지침",
           "check": false
         },
         {
@@ -1615,7 +1630,7 @@
       "glance": {
         "qty": "여행 중 개인 사용분",
         "caution": "마약류·향정 최대 30일분",
-        "docs": "5일 넘는 체류는 처방전",
+        "docs": "처방약은 의사 확인서 권장(보건부) · 마약류는 처방전",
         "declare": "개인 사용분은 별도 허가 없음"
       }
     }
