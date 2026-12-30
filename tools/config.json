@@ -871,7 +871,7 @@
       "slug": "australia",
       "name": "호주",
       "status": "official",
-      "group": "미국·유럽·호주",
+      "group": "호주·뉴질랜드",
       "sources": [
         {
           "kind": "ko",
@@ -907,9 +907,14 @@
           "kind": "local",
           "label": "호주 세관(수입금지) 규정 1956 제5조",
           "url": "https://www.legislation.gov.au/F1996B03651/2026-11-30/text"
+        },
+        {
+          "kind": "local",
+          "label": "호주 의약품 분류 기준(Poisons Standard, 2026년 10월판)",
+          "url": "https://www.legislation.gov.au/F2026L01327/latest/text"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2026-12-30",
       "summary": [
         {
           "text": "대부분의 의약품(일부 통제 약물 포함)은 본인 사용 목적으로, 원 포장 상태로, 최대 3개월분(제조사 권장 최대 용량 기준)까지 별도 허가 없이 가져갈 수 있습니다(여행자 반입 예외).",
@@ -938,7 +943,7 @@
         }
       ],
       "kit": [
-        "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
+        "에페드린 계열(슈도에페드린·메틸에페드린)·코데인과, 호주·뉴질랜드에서 처방약인 성분(UDCA 등)은 키트에서 제외했습니다."
       ],
       "ingredients": [
         {
@@ -955,9 +960,33 @@
         },
         {
           "name": "덱스트로메토르판",
-          "rule": "규제 근거를 찾지 못했습니다.",
-          "source": "약국 정리",
-          "check": true
+          "rule": "한 포장 600mg 이하·하루 권장량 120mg 이하이면 약국 판매 일반약(S2), 그 밖에는 처방약(S4)입니다.",
+          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 10월판)",
+          "check": false
+        },
+        {
+          "name": "우르소데옥시콜산(UDCA)·콜산",
+          "rule": "처방약(S4)입니다. 국내 복합 소화제(베아제·훼스탈 등)와 지사제 일부에 들어 있으니 확인하세요.",
+          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 10월판)",
+          "check": false
+        },
+        {
+          "name": "클로르페니라민(코 스프레이 등 외용)",
+          "rule": "일반약 등급은 먹는 약에만 있고, 코에 뿌리는 제형은 처방약(S4)입니다.",
+          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 10월판)",
+          "check": false
+        },
+        {
+          "name": "히드로코르티손 연고·크림",
+          "rule": "1% 이하·30g 이하 단일 성분은 약사 판매 일반약(S3)이고, 다른 성분(항진균제 제외)과 섞인 복합제는 처방약(S4)입니다.",
+          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 10월판)",
+          "check": false
+        },
+        {
+          "name": "항히스타민제(개별 규정 없는 성분)",
+          "rule": "따로 정하지 않은 항히스타민제는 묶음 항목으로 처방약(S4)에 들어갑니다.",
+          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 10월판)",
+          "check": false
         }
       ],
       "glance": {
@@ -965,6 +994,126 @@
         "caution": "코데인(처방 필수) · 슈도에페드린(통제 성분)",
         "docs": "코데인은 영문 처방전·소견서",
         "declare": "모든 의약품 입국카드 신고"
+      }
+    },
+    {
+      "slug": "new-zealand",
+      "name": "뉴질랜드",
+      "status": "official",
+      "group": "호주·뉴질랜드",
+      "sources": [
+        {
+          "kind": "ko",
+          "label": "외교부 해외안전여행",
+          "url": "https://www.0404.go.kr"
+        },
+        {
+          "kind": "local",
+          "label": "뉴질랜드 세관(NZ Customs) – Medicines",
+          "url": "https://www.customs.govt.nz/travel-to-and-from-new-zealand/medicines"
+        },
+        {
+          "kind": "local",
+          "label": "뉴질랜드 의약품청(Medsafe) – Personal Importation of Medicines",
+          "url": "https://www.medsafe.govt.nz/Consumers/MIET/ImportMedicines.asp"
+        },
+        {
+          "kind": "local",
+          "label": "뉴질랜드 Medsafe – 의약품 분류 데이터베이스",
+          "url": "https://www.medsafe.govt.nz/profs/class/classintro.asp"
+        },
+        {
+          "kind": "local",
+          "label": "뉴질랜드 보건부 – 슈도에페드린 감기약 안내",
+          "url": "https://www.health.govt.nz/our-work/regulation-health-and-disability-system/medicines-control/controlled-drugs/pseudoephedrine-cold-and-flu-medicines"
+        }
+      ],
+      "verified_on": "2026-12-30",
+      "summary": [
+        {
+          "text": "처방약은 본인에게 처방된 약을 원 포장(제조사 포장 또는 약국 라벨 포장) 그대로 가져가야 합니다. 3개월분을 넘으면 신고해야 하고, 약 라벨·처방전 사본·의사 소견서를 요구받을 수 있습니다.",
+          "source": "뉴질랜드 세관 「Medicines」",
+          "check": false
+        },
+        {
+          "text": "통제약물(Controlled drugs)은 항상 입국신고서(NZ Traveller Declaration)에 신고하고, 원 포장·1개월분 이하로, 처방전 사본이나 약 이름·함량이 적힌 의사 소견서를 지참해야 합니다.",
+          "source": "뉴질랜드 세관 「Medicines」",
+          "check": false
+        },
+        {
+          "text": "슈도에페드린이 든 의약품은 모두 통제약물이라 위 규정이 적용되고, 기내에 휴대해야 하며 다른 사람 몫은 가져갈 수 없습니다. 2024년부터 현지 약국에서 약사 상담 후 살 수 있게 됐지만 반입 규정은 바뀌지 않았습니다.",
+          "source": "뉴질랜드 세관 「Medicines」 · 뉴질랜드 보건부",
+          "check": false
+        },
+        {
+          "text": "다른 나라에서 일반약인 약도 뉴질랜드에서는 처방약일 수 있습니다. 성분별 분류는 Medsafe 분류 데이터베이스에서 확인할 수 있습니다.",
+          "source": "뉴질랜드 Medsafe",
+          "check": false
+        },
+        {
+          "text": "한약·전통 약재는 신고 대상 ‘위험 물품’이며, 일부 동식물 성분이 든 약재는 별도 허가가 필요합니다.",
+          "source": "뉴질랜드 세관 「Medicines」",
+          "check": false
+        }
+      ],
+      "kit": [
+        "에페드린 계열(슈도에페드린·메틸에페드린)·코데인과, 호주·뉴질랜드에서 처방약인 성분(UDCA·스코폴리아 등)은 키트에서 제외했습니다."
+      ],
+      "ingredients": [
+        {
+          "name": "슈도에페드린",
+          "rule": "통제약물입니다. 신고하고, 처방전 사본 또는 의사 소견서와 함께 1개월분 이하만 가져갈 수 있습니다.",
+          "source": "뉴질랜드 세관 「Medicines」",
+          "check": false
+        },
+        {
+          "name": "메틸에페드린",
+          "rule": "통제약물(Class B2)로 분류됩니다.",
+          "source": "뉴질랜드 Medsafe 의약품 분류 데이터베이스(2026.12 조회)",
+          "check": false
+        },
+        {
+          "name": "덱스트로메토르판",
+          "rule": "일부 포장 예외를 빼면 처방약입니다.",
+          "source": "뉴질랜드 Medsafe 의약품 분류 데이터베이스(2026.12 조회)",
+          "check": false
+        },
+        {
+          "name": "우르소데옥시콜산(UDCA)·콜산·스코폴리아",
+          "rule": "처방약입니다. 국내 복합 소화제·지사제 일부에 들어 있으니 확인하세요.",
+          "source": "뉴질랜드 Medsafe 의약품 분류 데이터베이스(2026.12 조회)",
+          "check": false
+        },
+        {
+          "name": "세티리진",
+          "rule": "5일분 이하 포장은 일반 판매, 그보다 큰 포장은 약국 판매(Pharmacy Only) 일반약입니다.",
+          "source": "뉴질랜드 Medsafe 의약품 분류 데이터베이스(2026.12 조회)",
+          "check": false
+        },
+        {
+          "name": "히드로코르티손 연고·크림",
+          "rule": "0.5% 이하 단일 성분은 약국 판매, 0.5% 초과~1% 이하·30g 이하 단일 성분은 약사 판매(Restricted)이고, 복합제는 처방약입니다.",
+          "source": "뉴질랜드 Medsafe 의약품 분류 데이터베이스(2026.12 조회)",
+          "check": false
+        },
+        {
+          "name": "클로르페니라민(코 스프레이 등 외용)",
+          "rule": "일반약 등급은 먹는 약에만 있고, 외용은 처방약입니다.",
+          "source": "뉴질랜드 Medsafe 의약품 분류 데이터베이스(2026.12 조회)",
+          "check": false
+        },
+        {
+          "name": "항히스타민제(개별 규정 없는 성분)",
+          "rule": "따로 정하지 않은 항히스타민제는 묶음 항목으로 처방약입니다.",
+          "source": "뉴질랜드 Medsafe 의약품 분류 데이터베이스(2026.12 조회)",
+          "check": false
+        }
+      ],
+      "glance": {
+        "qty": "별도 기준 없음(처방약은 3개월분)",
+        "caution": "슈도에페드린·메틸에페드린(통제약물)",
+        "docs": "처방약·통제약물은 처방전 사본 또는 의사 소견서",
+        "declare": "통제약물·3개월분 초과 처방약·한약 신고"
       }
     },
     {
@@ -1676,6 +1825,14 @@
         "spain",
         "czechia",
         "austria"
+      ]
+    },
+    {
+      "slug": "anz",
+      "name": "호주·뉴질랜드 여행 상비약 세트",
+      "countries": [
+        "australia",
+        "new-zealand"
       ]
     }
   ]
