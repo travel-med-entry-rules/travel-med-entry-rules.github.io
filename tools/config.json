@@ -53,7 +53,7 @@
           "url": "https://www.mhlw.go.jp/web/t_doc?dataId=81ac0782&dataType=0&pageNo=1"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "일반의약품·의약부외품은 용법·용량 기준 2개월분 이내, 처방약(독약·극약 포함)은 1개월분 이내입니다.",
@@ -168,7 +168,7 @@
           "url": "https://sso.agc.gov.sg/SL/HPA2007-S329-2016?ProvIds=Sc7-"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "법령(치료제 규정 제52조)상 개인용 수입은 제조사 권장 용량 또는 의사 권고 기준 1인 3개월분까지 수입업 허가 없이 가능합니다. HSA 여행자 안내도 3개월분을 상한으로 두며, 이 안내는 주로 처방약을 대상으로 작성돼 있습니다.",
@@ -237,9 +237,14 @@
           "kind": "local",
           "label": "충칭시 정부 – 출입국 시 개인용 의약품 휴대 요건(영문)",
           "url": "https://english.cq.gov.cn/services/entryandexit/FAQs/202606/t20260629_15782389.html"
+        },
+        {
+          "kind": "local",
+          "label": "중국 정부망 – 국가약품감독관리국 등 정신약품 목록 조정 공고(2024년 제54호)",
+          "url": "https://www.gov.cn/zhengce/zhengceku/202405/content_6951026.htm"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "일반 의약품은 개인 사용에 합리적인 수량만 허용되며, 구체적인 수량 기준은 제시돼 있지 않습니다. 세관 검사 대상입니다.",
@@ -299,8 +304,8 @@
         },
         {
           "name": "덱스트로메토르판",
-          "rule": "단일 성분 제제는 2024년 7월 1일부터 제2류 정신약품으로 지정. 복합 감기약은 지정 대상이 아님.",
-          "source": "중국 국가약품감독관리국 공고(2024년 제54호) 관련 보도",
+          "rule": "2024년 7월 1일부터 제2류 정신약품 목록에 올랐습니다. 공고문에는 단일 성분·복합제 구분이 없어, 덱스트로메토르판이 든 종합감기약에 어떻게 적용되는지는 확인이 필요합니다.",
+          "source": "중국 국가약품감독관리국·공안부·국가위생건강위원회 공고(2024년 제54호)",
           "check": true
         },
         {
@@ -349,7 +354,7 @@
           "url": "https://en.fda.moph.go.th/entrepreneurs-narcotic-drugs-and-psychotropic-substances/category/guidance-for-travelers-under-treatment-carrying-personal-medications-containing-narcotic-drugs-into-/"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "일반 의약품은 개인 사용 30일분 이내입니다.",
@@ -526,7 +531,7 @@
           "url": "https://bvdkbaclieu.gov.vn/upload/1000079/20260613/771_Thong-tu-18-2026-TT-BYT_5f0ad354fb.pdf"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "마약·향정·전구물질이 아닌 의약품은 1회 세관가 200달러 이하(1인 연 3회 이하) 또는 처방 기준 30일분 이하면 수입 허가 없이 휴대할 수 있습니다.",
@@ -618,6 +623,11 @@
         },
         {
           "kind": "local",
+          "label": "필리핀 대법원 전자도서관 – 위험약물위원회 규정 2018년 제1호(에페드린·슈도에페드린 함유 제제 재분류)",
+          "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/10/89864"
+        },
+        {
+          "kind": "local",
           "label": "필리핀 마약단속청(PDEA) – 위험약물 휴대 여행자 지침(2025, INCB 게재)",
           "url": "https://www.incb.org/incb/uploads/documents/Travellers/files/Revised-Guidelines-for-International-Travelers-Carrying-Dangerous-Drugs_13Jan2025.pdf"
         },
@@ -627,10 +637,10 @@
           "url": "https://ddb.gov.ph/wp-content/uploads/2025/08/Updated-Lists-of-controlled-substances-as-of-July-2025.pdf"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
-          "text": "개인용으로 일반 의약품 50g까지는 FDA 사전 허가 없이 반입할 수 있습니다(합동회람 제1호, 2015). 50g을 어떻게 계산하는지는 회람에 명확하지 않습니다.",
+          "text": "개인용으로 일반 의약품 50g까지는 FDA 사전 허가 없이 반입할 수 있습니다(합동회람 제1호, 2015). 50g은 품목별이 아니라 일반 의약품 전체를 합친 양입니다.",
           "source": "필리핀 보건부·FDA·관세청 합동회람 제1호(2015)",
           "check": false
         },
@@ -657,9 +667,9 @@
       "ingredients": [
         {
           "name": "슈도에페드린·에페드린",
-          "rule": "이를 함유한 제제는 위험약물로 관리됩니다(위험약물위원회 규정 2005, 이후 개정). 휴대하려면 처방전·의사 소견서 원본이 필요합니다. 2018년 개정 규정 원문은 직접 확인하지 못했습니다.",
-          "source": "필리핀 위험약물위원회(DDB) 규정·PDEA 지침",
-          "check": true
+          "rule": "이를 함유한 제제는 위험약물로 재분류돼 관리됩니다(위험약물위원회 규정 2018년 제1호). 복합제·일반약에 대한 예외는 규정에 없습니다. 휴대하려면 처방전·의사 소견서 원본이 필요합니다.",
+          "source": "필리핀 위험약물위원회(DDB) 규정 2018년 제1호·PDEA 지침",
+          "check": false
         },
         {
           "name": "코데인·디히드로코데인",
@@ -669,9 +679,9 @@
         },
         {
           "name": "덱스트로메토르판",
-          "rule": "규제 목록에서 확인하지 못했습니다.",
-          "source": "약국 정리",
-          "check": true
+          "rule": "위험약물위원회 통제물질 목록(2025.7)에 없습니다. 목록은 덱스트로메토르판이 국제 통제 대상이 아니라고 적고 있습니다.",
+          "source": "필리핀 위험약물위원회 통제물질 목록(2025.7)",
+          "check": false
         }
       ],
       "glance": {
@@ -699,8 +709,8 @@
         },
         {
           "kind": "local",
-          "label": "인도네시아 식약청(BPOM) – 개인용 의약품 반입 안내(영문 병기)",
-          "url": "https://sertifikasicdob.pom.go.id/wasdisobat/sas/"
+          "label": "인도네시아 식약청(BPOM) – 여행자 개인용 의약품 반입 안내 리플릿(영문, PDF)",
+          "url": "https://www.pom.go.id/storage/katabpom-dokumen/LXqn7aHCBH2EjRm5s5I3vofa67UQfnG8BENemKwd.pdf"
         },
         {
           "kind": "local",
@@ -723,7 +733,7 @@
           "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2025permenkes015.pdf#page=19"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "일반 의약품은 처방전 없이 고형제(정제·캡슐 등) 품목당 30개, 반고형제·액제·에어로졸은 품목당 3개까지 휴대할 수 있습니다. 넘으면 영문 처방전이 있어야 하고 최대 90일분입니다.",
@@ -748,7 +758,6 @@
       ],
       "kit": [
         "뎅기열 유행 지역입니다. 여행 중이나 귀국 후 2주 안에 열이 나면 이부프로펜·아스피린 대신 아세트아미노펜(타이레놀)을 제품 용법대로 드시고, 아세트아미노펜이 든 종합감기약과 겹쳐 먹지 마세요. 열이 나면 일찍 진료를 받으세요. 특히 열이 내린 뒤 1~2일 사이에 복통, 하루 3번 이상 구토, 잇몸·코 출혈, 피 섞인 구토·변, 심한 피로·안절부절이 생기면 바로 병원·응급실로 가세요.",
-        "공식 규정을 직접 확인하지 못했습니다. 키트 구매 전 약사와 상담이 필요합니다.",
         "에페드린 계열·코데인 함유 제품은 키트에서 제외했습니다."
       ],
       "ingredients": [
@@ -810,7 +819,7 @@
           "url": "https://www.dea.gov/sites/default/files/2026-05/Traveling%20With%20Medication_5.pdf"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "외국인 여행자는 의약품을 90일분까지 가져갈 수 있습니다. 다만 이 기준이 모든 약의 반입을 보장하지는 않습니다.",
@@ -910,11 +919,11 @@
         },
         {
           "kind": "local",
-          "label": "호주 의약품 분류 기준(Poisons Standard, 2026년 10월판)",
-          "url": "https://www.legislation.gov.au/F2026L01327/latest/text"
+          "label": "호주 의약품 분류 기준(Poisons Standard, 2026년 12월판)",
+          "url": "https://www.legislation.gov.au/F2026L01721/latest/text"
         }
       ],
-      "verified_on": "2026-12-30",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "대부분의 의약품(일부 통제 약물 포함)은 본인 사용 목적으로, 원 포장 상태로, 최대 3개월분(제조사 권장 최대 용량 기준)까지 별도 허가 없이 가져갈 수 있습니다(여행자 반입 예외).",
@@ -961,31 +970,31 @@
         {
           "name": "덱스트로메토르판",
           "rule": "한 포장 600mg 이하·하루 권장량 120mg 이하이면 약국 판매 일반약(S2), 그 밖에는 처방약(S4)입니다.",
-          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 10월판)",
+          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 12월판)",
           "check": false
         },
         {
           "name": "우르소데옥시콜산(UDCA)·콜산",
           "rule": "처방약(S4)입니다. 국내 복합 소화제(베아제·훼스탈 등)와 지사제 일부에 들어 있으니 확인하세요.",
-          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 10월판)",
+          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 12월판)",
           "check": false
         },
         {
           "name": "클로르페니라민(코 스프레이 등 외용)",
           "rule": "일반약 등급은 먹는 약에만 있고, 코에 뿌리는 제형은 처방약(S4)입니다.",
-          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 10월판)",
+          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 12월판)",
           "check": false
         },
         {
           "name": "히드로코르티손 연고·크림",
           "rule": "1% 이하·30g 이하 단일 성분은 약사 판매 일반약(S3)이고, 다른 성분(항진균제 제외)과 섞인 복합제는 처방약(S4)입니다.",
-          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 10월판)",
+          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 12월판)",
           "check": false
         },
         {
           "name": "항히스타민제(개별 규정 없는 성분)",
           "rule": "따로 정하지 않은 항히스타민제는 묶음 항목으로 처방약(S4)에 들어갑니다.",
-          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 10월판)",
+          "source": "호주 의약품 분류 기준(Poisons Standard, 2026년 12월판)",
           "check": false
         }
       ],
@@ -1028,7 +1037,7 @@
           "url": "https://www.health.govt.nz/our-work/regulation-health-and-disability-system/medicines-control/controlled-drugs/pseudoephedrine-cold-and-flu-medicines"
         }
       ],
-      "verified_on": "2026-12-30",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "처방약은 본인에게 처방된 약을 원 포장(제조사 포장 또는 약국 라벨 포장) 그대로 가져가야 합니다. 3개월분을 넘으면 신고해야 하고, 약 라벨·처방전 사본·의사 소견서를 요구받을 수 있습니다.",
@@ -1148,7 +1157,7 @@
           "url": "https://www.gov.uk/drug-safety-update/pseudoephedrine-and-ephedrine-regular-review-of-minimising-risk-of-misuse-in-the-uk"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "영국은 EU·솅겐 회원국이 아니므로 영국 자체 규정이 적용되며, 솅겐 증명서로는 영국 1군(Schedule 1) 약물을 반입할 수 없습니다.",
@@ -1318,9 +1327,14 @@
           "kind": "local",
           "label": "Légifrance – 2017년 7월 12일 부령(덱스트로메토르판 등 처방 의무)",
           "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000035187458"
+        },
+        {
+          "kind": "local",
+          "label": "프랑스 의약품청(ANSM) – 오피오이드 진통제 사용 현황 보고서(2019, PDF)",
+          "url": "https://ansm.sante.fr/uploads/2020/10/19/20201019-rapport-antalgiques-opioides-fev-2019-3-pdf-2019-03-06.pdf"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "개인 사용량은 처방전에 적힌 치료 기간, 처방전이 없으면 3개월분까지입니다.",
@@ -1353,15 +1367,15 @@
         },
         {
           "name": "덱스트로메토르판",
-          "rule": "프랑스 현지에서는 2017년부터 처방전이 있어야 살 수 있는 약입니다. 현지 판매 규제이며, 여행자 반입은 일반 의약품 기준(3개월분)을 따릅니다. (Légifrance 원문은 직접 열람하지 못했습니다.)",
-          "source": "프랑스 2017년 7월 12일 부령(Légifrance)",
-          "check": true
+          "rule": "프랑스 현지에서는 2017년 7월 12일 부령으로 덱스트로메토르판이 든 모든 의약품이 처방전이 있어야 살 수 있는 약이 됐습니다. 현지 판매 규제이며, 여행자 반입은 일반 의약품 기준(3개월분)을 따릅니다.",
+          "source": "프랑스 의약품청(ANSM) 보고서·2017년 7월 12일 부령",
+          "check": false
         },
         {
           "name": "코데인",
-          "rule": "마약류로 관리됩니다. 저함량 복합제 예외가 있는지는 이 나라 기준으로 따로 확인하지 못했습니다. 이 세트에는 들어 있지 않습니다.",
-          "source": "각국 공식 안내",
-          "check": true
+          "rule": "약한 오피오이드로 독성물질 1목록(처방 필수)에 들어 있으며, 2017년 7월부터 저함량 복합제를 포함해 코데인이 든 모든 의약품이 처방약입니다. 마약(stupéfiant) 목록은 아닙니다. 이 세트에는 들어 있지 않습니다.",
+          "source": "프랑스 의약품청(ANSM) 보고서",
+          "check": false
         }
       ],
       "glance": {
@@ -1398,7 +1412,7 @@
           "url": "https://www.gesetze-im-internet.de/btmg_1981/anlage_iii.html"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "입국 시 통상적인 개인 사용량(의약품법 제73조 2항)은 반입할 수 있으며, 용법 기준 최대 3개월분입니다.",
@@ -1470,7 +1484,7 @@
           "url": "https://gstatic.olympics.com/s3/mc2026/documents/Documents/Section%201/Customs%20and%20Freight%20Forwarding%20Guide_V2_IT.pdf#page=44"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "의약품은 이탈리아 체류 기간에 맞는 양이면 휴대 반입할 수 있습니다. 처방이 필요한 약은 최소한 영문으로 된 정식 처방전(가능하면 용법 포함)을 갖추고, 요청하면 보건·세관 당국에 보여 주세요.",
@@ -1527,7 +1541,7 @@
           "url": "https://www.government.nl/topics/medicines/question-and-answer/can-i-take-my-medication-abroad"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "본인 사용분만, 원래 포장 그대로 반입할 수 있으며, 세관이 본인(또는 자녀) 약이라는 증빙을 요구할 수 있습니다. 약국·의사가 발급한 약 목록(medication passport)이 증빙이 됩니다.",
@@ -1594,7 +1608,7 @@
           "url": "https://www.aemps.gob.es/medicamentos-de-uso-humano/estupefacientes-y-psicotropos/preguntas-y-respuestas-sobre-medicamentos-estupefacientes-y-o-psicotropos-de-personas-que-viajen-a-espana/"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "일반 의약품도 처방된 치료에 맞는 양이어야 하고, 원칙적으로 3개월분을 넘지 않아야 합니다. 정당한 사유가 있으면 예외로 인정될 수 있습니다.",
@@ -1607,9 +1621,9 @@
           "check": false
         },
         {
-          "text": "마약류·향정신성 의약품은 AEMPS 허가가 필요하며, 출발 최소 10일 전까지 신청해야 합니다. 최대 3개월분(의료용 대마는 15일분)입니다.",
-          "source": "스페인 의약품청(AEMPS) 마약류 FAQ",
-          "check": false
+          "text": "마약류·향정신성 의약품은 AEMPS 허가가 필요하며, 출발 최소 10일 전까지 신청해야 합니다. AEMPS FAQ는 최대 3개월분(의료용 대마는 15일분)으로 안내하지만, AEMPS 허가 안내 페이지 일부와 스페인 영사관 안내는 최대 30일분으로 적고 있어 공식 안내끼리 다릅니다.",
+          "source": "스페인 의약품청(AEMPS) 마약류 FAQ·허가 안내·주멜버른 스페인 영사관",
+          "check": true
         },
         {
           "text": "성분별로 일정량을 넘으면 증명서가 필요하며, 기준량은 INCB 지침을 따릅니다.",
@@ -1666,7 +1680,7 @@
           "url": "https://mzv.gov.cz/public/df/10/ee/5226457_3117556_EN_METHODICAL_MEASURE_OF_THE_MoH_CZ_travellers_with_NDPS.pdf"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "본인 사용량과 체류 기간에 맞는 양이면 면세로 반입할 수 있습니다.",
@@ -1738,7 +1752,7 @@
           "url": "https://findok.bmf.gv.at/findok/iwg/48/48238/48238.7.pdf#page=18"
         }
       ],
-      "verified_on": "2026-12-23",
+      "verified_on": "2027-01-01",
       "summary": [
         {
           "text": "해외 거주 여행자는 여행 중 필요한 개인 사용량을 별도 수입 허가 없이 휴대할 수 있습니다.",
@@ -1746,9 +1760,9 @@
           "check": false
         },
         {
-          "text": "'해외 구입 약은 품목당 3상자까지' 규칙은 오스트리아 거주자와 다른 EU 회원국 거주자에게 적용됩니다. 한국 등 비EU 거주자는 통상적인 개인 필요량 기준입니다.",
-          "source": "오스트리아 재무부 세관 실무지침(2.3.9)",
-          "check": false
+          "text": "'해외 구입 약은 품목당 3상자까지' 규칙은 오스트리아 거주자와 다른 EU 회원국 거주자에게 적용됩니다. 한국 등 비EU 거주자는 통상적인 개인 필요량 기준입니다. 다만 사회보건부 여행 안내는 거주지 구분 없이 '개인 필요량(최대 소매 포장 3개)'으로 적고 있어 두 공식 안내가 다릅니다.",
+          "source": "오스트리아 재무부 세관 실무지침(2.3.9)·사회보건부",
+          "check": true
         },
         {
           "text": "사회보건부 여행 안내에 따르면 처방약(rezeptpflichtig)인 의약품은 개인 필요량임을 보여 줄 담당 의사 확인서를 지참하도록 안내하지만, 의약품수입법 제11조와 재무부 세관 실무지침에는 이 서류 요건이 없습니다.",
